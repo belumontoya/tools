@@ -1,0 +1,25 @@
+{
+  "tools": [
+    {
+      "id": "houston-cli",
+      "name": "Houston CLI",
+      "type": "tool",
+      "category": "cli",
+      "description": "Launch prototypes in seconds, not hours",
+      "path": "/houston-cli",
+      "githubPath": "https://github.com/belumontoya/belus-tools/tree/main/houston-cli",
+      "stats": "6 commands • Zero config • Git workflow included"
+    },
+    {
+      "id": "claude-skills",
+      "name": "Claude Skills",
+      "type": "resource",
+      "category": "skills",
+      "description": "Automate your dev workflow with AI patterns",
+      "path": "/claude-skills",
+      "githubPath": "https://github.com/belumontoya/belus-tools/tree/main/claude-skills",
+      "stats": "20 skills • Framework-agnostic • Auto-activation"
+    }
+  ],
+  "generated": "2026-03-27T14:02:20.947Z"
+}

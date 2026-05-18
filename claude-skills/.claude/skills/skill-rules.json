@@ -1,0 +1,159 @@
+{
+  "version": "1.0",
+  "description": "Skill activation triggers for Claude Code (Beacon Project). Controls when skills automatically suggest or block actions.",
+  "skills": {
+    "debug-logger-enforcer": {
+      "type": "guardrail",
+      "enforcement": "suggest",
+      "priority": "high",
+      "description": "Enforces Beacon's debug logging patterns (useDebugLogger for Vue, simpleDebugLog for TS)",
+      "promptTriggers": {
+        "keywords": [
+          "console",
+          "console.log",
+          "log",
+          "debug",
+          "logger",
+          "logging",
+          "debug output",
+          "console.warn",
+          "console.error"
+        ],
+        "intentPatterns": [
+          "(add|create|write|use).*?(log|debug|console)",
+          "(how to|how do I).*?(log|debug)",
+          "console\\.log"
+        ]
+      },
+      "fileTriggers": {
+        "pathPatterns": ["src/**/*.ts", "src/**/*.vue", "src/**/*.js"],
+        "pathExclusions": ["**/*.test.ts", "**/*.spec.ts", "**/scripts/**"],
+        "contentPatterns": ["console\\.log", "console\\.warn", "console\\.error", "console\\.info"]
+      }
+    },
+    "skill-developer": {
+      "type": "domain",
+      "enforcement": "suggest",
+      "priority": "high",
+      "description": "Meta-skill for creating and managing Claude Code skills",
+      "promptTriggers": {
+        "keywords": [
+          "skill system",
+          "create skill",
+          "add skill",
+          "skill triggers",
+          "skill rules",
+          "hook system",
+          "skill development",
+          "skill-rules.json"
+        ],
+        "intentPatterns": [
+          "(how do|how does|explain).*?skill",
+          "(create|add|modify|build).*?skill",
+          "skill.*?(work|trigger|activate|system)"
+        ]
+      }
+    },
+    "project-planning": {
+      "type": "domain",
+      "enforcement": "suggest",
+      "priority": "medium",
+      "description": "Strategic planning and task breakdown methodology",
+      "promptTriggers": {
+        "keywords": [
+          "plan",
+          "planning",
+          "architecture",
+          "design",
+          "strategy",
+          "roadmap",
+          "break down",
+          "task breakdown",
+          "implementation plan"
+        ],
+        "intentPatterns": [
+          "(create|make|build|develop).*?plan",
+          "(how to|how should I).*?(plan|approach|architect)",
+          "(break down|organize).*?(task|feature|project)"
+        ]
+      }
+    },
+    "step-by-step-execution": {
+      "type": "domain",
+      "enforcement": "suggest",
+      "priority": "medium",
+      "description": "Methodical step-by-step implementation patterns",
+      "promptTriggers": {
+        "keywords": ["step by step", "methodical", "systematic", "implement", "walk through", "guide me", "one by one"],
+        "intentPatterns": [
+          "step.by.step",
+          "(walk|guide).me.through",
+          "(implement|build).*?(carefully|methodically|systematically)"
+        ]
+      }
+    },
+    "frontend-dev-guidelines": {
+      "type": "domain",
+      "enforcement": "suggest",
+      "priority": "high",
+      "description": "Vue 3 + Dialtone + TypeScript best practices for Beacon",
+      "promptTriggers": {
+        "keywords": [
+          "component",
+          "vue component",
+          "UI",
+          "interface",
+          "page",
+          "modal",
+          "dialog",
+          "form",
+          "Dialtone",
+          "dt-",
+          "styling",
+          "LESS",
+          "frontend",
+          "Vue",
+          "composable",
+          "pinia",
+          "reactive"
+        ],
+        "intentPatterns": [
+          "(create|add|make|build|update|modify|edit).*?(component|UI|page|modal|dialog|form)",
+          "(how to|best practice).*?(component|vue|dialtone)",
+          "(style|design|layout).*?(component|UI)",
+          "(use|create).*?(composable|pinia)"
+        ]
+      },
+      "fileTriggers": {
+        "pathPatterns": ["src/components/**/*.vue", "src/views/**/*.vue", "src/composables/**/*.ts", "src/**/*.vue"],
+        "pathExclusions": ["**/*.test.ts", "**/*.spec.ts", "**/vite.config.ts", "**/tsconfig.json"],
+        "contentPatterns": [
+          "from '@dialpad/dialtone",
+          "<dt-",
+          "defineComponent",
+          "script setup",
+          "usePinia",
+          "useRouter"
+        ]
+      }
+    }
+  },
+  "notes": {
+    "enforcement_types": {
+      "suggest": "Skill suggestion appears but doesn't block execution",
+      "block": "Requires skill to be used before proceeding (guardrail)",
+      "warn": "Shows warning but allows proceeding"
+    },
+    "priority_levels": {
+      "critical": "Highest - Always trigger when matched",
+      "high": "Important - Trigger for most matches",
+      "medium": "Moderate - Trigger for clear matches",
+      "low": "Optional - Trigger only for explicit matches"
+    },
+    "customization": {
+      "pathPatterns": "Adjust to match your project structure (blog-api, auth-service, etc.)",
+      "keywords": "Add domain-specific terms relevant to your project",
+      "intentPatterns": "Use regex for flexible user intent matching"
+    }
+  }
+}

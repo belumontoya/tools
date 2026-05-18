@@ -1,0 +1,320 @@
+{
+  "id": "houston-cli",
+  "hero": {
+    "title": "Houston CLI",
+    "description": "Command-line tool to scaffold and maintain Vue component prototypes for the Design Studio project. Streamlines creating and managing prototypes in a structured way, whether working on the real project or in a safe testing sandbox."
+  },
+  "sections": [
+    {
+      "title": "Why Houston",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Houston solves the tedious, error-prone process of manually creating Vue component prototypes. Instead of creating files by hand, copying boilerplate, updating registries, and remembering naming conventions, Houston generates everything correctly in seconds."
+        },
+        {
+          "type": "feature",
+          "value": [
+            {
+              "title": "5x Faster",
+              "description": "Create prototypes in 30 seconds vs 3 minutes manually. Houston generates all files, metadata, and registry updates instantly."
+            },
+            {
+              "title": "Zero Errors",
+              "description": "No typos, missing imports, or incorrect file structures. Houston follows conventions perfectly every time."
+            },
+            {
+              "title": "Consistent Structure",
+              "description": "Every prototype follows the same conventions and patterns. Your entire team uses the same file organization and naming."
+            },
+            {
+              "title": "Safe Testing",
+              "description": "Sandbox mode protects your production code. Test Houston commands without touching real project files."
+            },
+            {
+              "title": "Maintenance Tools",
+              "description": "Find, clean, and manage prototypes easily with built-in commands. No manual file hunting or cleanup."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "value": {
+            "headers": ["Task", "Manual", "Houston", "Time Saved"],
+            "rows": [
+              ["Create prototype files", "2 min", "10 sec", "1m 50s"],
+              ["Set up metadata", "1 min", "automatic", "1m"],
+              ["Update registries", "30 sec", "automatic", "30s"],
+              ["Git workflow", "2 min", "30 sec", "1m 30s"],
+              ["Add components", "3 min", "30 sec", "2m 30s"],
+              ["Total per prototype", "8m 30s", "1m 10s", "7m 20s (86% faster)"]
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "value": "Real impact: Creating 10 prototypes saves 73 minutes (over an hour) of tedious work."
+        }
+      ]
+    },
+    {
+      "title": "Quick Start",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "From the root of your Design Studio project, run the interactive prototype creator:"
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "bash",
+            "code": "# Start the interactive prototype creator\nhouston launch\n\n# Follow the prompts to:\n# 1. Enter component name in PascalCase (e.g., \"MyButton\")\n# 2. Add project details (name, status, description)\n# 3. Choose a template (empty, web, meetings, reference)\n\n# Your new component will be created in:\n# - prototypes/MyButton.vue\n# - prototypes/MyButton.meta.js"
+          }
+        },
+        {
+          "type": "text",
+          "value": "Add Dialtone components to your prototype:"
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "bash",
+            "code": "# Add Dialtone components to an existing prototype\nhouston add\n\n# Follow prompts to:\n# 1. Select the target prototype\n# 2. Choose components from the Dialtone library\n# 3. Components will be added with proper imports and examples"
+          }
+        }
+      ]
+    },
+    {
+      "title": "houston launch - Create New Prototype",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Creates a complete Vue component prototype by asking you questions. Think of it like a form that generates all the files you need."
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "bash",
+            "code": "houston launch"
+          }
+        },
+        {
+          "type": "text",
+          "value": "Houston will ask you:"
+        },
+        {
+          "type": "list",
+          "value": [
+            "What's your component name? (use PascalCase like 'MyButton' or 'UserProfile')",
+            "What's the project name?",
+            "What's the status? (In Progress, Complete, etc.)",
+            "Add a description of what this prototype does",
+            "Choose a template: empty (blank slate), web (basic layout), meetings (video call UI), or reference (example)"
+          ]
+        },
+        {
+          "type": "text",
+          "value": "What Houston creates for you:"
+        },
+        {
+          "type": "list",
+          "value": [
+            "prototypes/YourComponent.vue - The Vue component file",
+            "prototypes/YourComponent.meta.js - Metadata about your prototype",
+            "Updates the component registry so it shows up in the app"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "houston add - Add Dialtone Components",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Adds Dialtone design system components to an existing prototype. Instead of manually importing components, Houston handles it for you."
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "bash",
+            "code": "houston add"
+          }
+        },
+        {
+          "type": "text",
+          "value": "Houston will ask you:"
+        },
+        {
+          "type": "list",
+          "value": [
+            "Which prototype do you want to update? (shows list of your prototypes)",
+            "Which Dialtone components do you need? (Button, Input, Modal, etc.)"
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Houston automatically adds the import statements and basic usage examples to your prototype file."
+        }
+      ]
+    },
+    {
+      "title": "houston github - Save to GitHub",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Guides you through saving your prototype to GitHub. Handles all the Git commands (branch, commit, push) with simple questions."
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "bash",
+            "code": "houston github"
+          }
+        },
+        {
+          "type": "text",
+          "value": "Houston will:"
+        },
+        {
+          "type": "list",
+          "value": [
+            "Check what branch you're on",
+            "Ask if you want to create a new branch (recommended)",
+            "Ask for a branch name (e.g., 'feature/new-button')",
+            "Create a commit with your changes",
+            "Push everything to GitHub"
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Example interaction: Houston asks 'Would you like to create a new branch?' → You answer 'Y' → Houston asks 'Enter branch name:' → You type 'feature/my-prototype' → Houston creates the branch, commits, and pushes."
+        }
+      ]
+    },
+    {
+      "title": "houston find - Open Existing Prototype",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Search for and open any prototype file in your editor. No need to navigate folders manually."
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "bash",
+            "code": "houston find button"
+          }
+        },
+        {
+          "type": "text",
+          "value": "Type part of the prototype name (like 'button' or 'user'). Houston shows matching files and opens your selection in VS Code or your default editor."
+        }
+      ]
+    },
+    {
+      "title": "houston webify - Connect Figma Designs",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Pulls component properties from Figma and generates code connection files. Useful for keeping designs and code in sync."
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "bash",
+            "code": "houston webify Button --figma \"https://www.figma.com/design/abc123/...\""
+          }
+        },
+        {
+          "type": "text",
+          "value": "Requirements: You need a Figma access token in your .env file (see Installation section). Houston fetches the component data and creates Button.json (metadata) and Button.js (code connect config)."
+        }
+      ]
+    },
+    {
+      "title": "houston clean - Remove Everything",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Removes all files and changes that Houston created. Use this to start fresh or undo test prototypes."
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "bash",
+            "code": "houston clean"
+          }
+        },
+        {
+          "type": "text",
+          "value": "Warning: This cannot be undone. Make sure to commit any work you want to keep before running clean."
+        }
+      ]
+    },
+    {
+      "title": "Installation",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Install Houston globally via npm to use the CLI from any project directory:"
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "bash",
+            "code": "git clone git@github.com:dialpad/houston-cli.git\ncd houston-cli\nnpm install\nchmod +x bin/houston.js\nnpm install -g .\n\n# Verify installation\nhouston --version"
+          }
+        },
+        {
+          "type": "text",
+          "value": "For the webify command, set up your Figma token:"
+        },
+        {
+          "type": "list",
+          "value": [
+            "Copy .env.example to .env",
+            "Generate a token at Figma Settings > Personal Access Tokens",
+            "Add FIGMA_TOKEN=your_token to .env",
+            "Never commit .env with real tokens to version control"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Testing Mode",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Enable a sandbox environment under ./testing/src/ to safely try Houston without touching your real project files."
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "bash",
+            "code": "# Enable testing mode\nhouston testing-mode on\n\n# All commands now operate in testing/ directory\nhouston launch\nhouston find MyProto\n\n# Disable testing mode (removes testing/ directory)\nhouston testing-mode off"
+          }
+        },
+        {
+          "type": "text",
+          "value": "All files including components, metadata, images, and logs will be created under testing/ and removed when disabled."
+        }
+      ]
+    },
+    {
+      "title": "Project Structure",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Houston generates and manages files in a structured layout:"
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "plaintext",
+            "code": "[PROJECT_ROOT]/\n  src/\n    prototypes/           ← .vue + .meta.js + state.js\n    templates/\n      prototypes/         ← Template files (never modified)\n    data/\n      components.js       ← Updated by addElement\n      dialtone-components.json\n  public/\n    components/           ← Generated thumbnails\n      light/\n      dark/\n\ntesting/                  ← Sandbox mode output\n  src/prototypes/         ← Same structure in sandbox"
+          }
+        }
+      ]
+    }
+  ]
+}

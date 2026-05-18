@@ -1,0 +1,425 @@
+{
+  "id": "claude-skills",
+  "hero": {
+    "title": "Claude Skills",
+    "description": "20 portable AI workflows for maintaining code quality in any codebase. Download individual ZIPs—no cloning needed."
+  },
+  "sections": [
+    {
+      "title": "What Are Claude Skills",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Claude Skills are reusable AI patterns that help maintain code quality and enforce best practices when working with Claude Code (Anthropic's AI coding assistant). Think of them as quality control guidelines that Claude automatically follows."
+        },
+        {
+          "type": "text",
+          "value": "Each skill is a simple markdown file that Claude reads and applies to your work. When you're writing code, creating commits, or planning features, Claude activates the relevant skills automatically based on what you're doing."
+        },
+        {
+          "type": "feature",
+          "value": [
+            {
+              "title": "Framework-Agnostic",
+              "description": "Works with Vue, React, Angular, Svelte, or vanilla JavaScript. Not tied to any specific framework or library."
+            },
+            {
+              "title": "No Dependencies",
+              "description": "Just markdown files - no npm packages or plugins to install. Zero configuration needed."
+            },
+            {
+              "title": "Easy Installation",
+              "description": "Download ZIP, extract to .claude/skills/, done. Takes less than a minute to add any skill."
+            },
+            {
+              "title": "Fully Customizable",
+              "description": "Edit the markdown files to match your project's style and conventions. Make skills work exactly how you need."
+            },
+            {
+              "title": "Portable",
+              "description": "Copy skills between projects or share with your team via ZIP files. One skill can benefit multiple codebases."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Use Skills",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Skills ensure consistency and quality without you having to remember every best practice or guideline. Instead of telling Claude 'remember to use our debug logger' every time, the skill makes Claude check automatically."
+        },
+        {
+          "type": "text",
+          "value": "Real benefits you'll see:"
+        },
+        {
+          "type": "list",
+          "value": [
+            "Consistent code style across your project - Claude follows your conventions automatically",
+            "Better commit messages - Enforces clear, descriptive commit format",
+            "Less duplicate code - Claude checks for existing functions before writing new ones",
+            "Proper component structure - Enforces data flow patterns and prevents bad dependencies",
+            "Cleaner logs - Removes noise from console, keeps only useful debug information",
+            "Documentation stays in sync - Automatically updates docs when code changes"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Frontend Development Skills",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Three skills focused on building quality frontend interfaces with modern frameworks and design systems."
+        },
+        {
+          "type": "item-list",
+          "value": [
+            {
+              "name": "frontend-dev-guidelines",
+              "purpose": "Comprehensive Vue 3/TypeScript development patterns including IndexedDB data access, lazy loading with defineAsyncComponent, file organization, Dialtone styling, Vue Router setup, and performance optimization using reactive composables. This is your go-to guide for building modern Vue applications with best practices baked in.",
+              "whenToUse": "Creating any Vue components, building new views or features, setting up data layers, working with routing, or writing frontend code in general. Especially helpful for maintaining consistent patterns across a team.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/frontend-dev-guidelines.zip"
+            },
+            {
+              "name": "dialtone-patterns",
+              "purpose": "Vue 3 + Dialtone + Houston best practices for proper component usage, utility classes, and design system patterns. Ensures you're using Dialtone components correctly and following Dialpad's design system conventions.",
+              "whenToUse": "Working with Dialtone components, building Vue 3 interfaces that need to match Dialpad's design system, or ensuring your components follow established UI patterns.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/dialtone-patterns.zip"
+            },
+            {
+              "name": "d3-visualization",
+              "purpose": "Interactive data visualization patterns using d3.js for custom charts, graphs, network diagrams, and geographic visualizations. Goes beyond standard charting libraries for truly custom data displays.",
+              "whenToUse": "Creating bespoke visualizations that standard charting libraries can't handle, building interactive data explorations, or designing custom network or geographic displays.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/d3-visualization.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Code Quality Skills",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Five skills that enforce code quality standards and prevent common mistakes."
+        },
+        {
+          "type": "item-list",
+          "value": [
+            {
+              "name": "code-comment-standards",
+              "purpose": "Enforces clear, helpful code comments that document current functionality in an approachable format. No phase/task/step references. Focuses on 'what the code does' rather than lengthy explanations of 'why'. Uses TSDoc for public APIs and links to documentation for architectural details.",
+              "whenToUse": "Writing or reviewing code comments. Ensures comments are actually helpful and don't become outdated noise.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/code-comment-standards.zip"
+            },
+            {
+              "name": "code-reuse-enforcer",
+              "purpose": "Enforces checking existing code before creating new implementations. Follows the USE → IMPROVE → ADD principle: first try to use what exists, then improve it if needed, and only add new code as a last resort. Prevents duplicate utilities and functions.",
+              "whenToUse": "About to write new functions, components, or utilities. Claude will search the codebase first to see if something similar already exists.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/code-reuse-enforcer.zip"
+            },
+            {
+              "name": "debug-logger-enforcer",
+              "purpose": "Enforces centralized debug logger functions instead of console.log statements. Supports custom debug loggers with global flag control and provides an escape hatch for temporary debugging. Keeps production console clean while maintaining easy debugging in development.",
+              "whenToUse": "Writing logging code or reviewing console statements. Particularly important before production deployments.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/debug-logger-enforcer.zip"
+            },
+            {
+              "name": "log-signal-analyzer",
+              "purpose": "Evaluates debug log signal-to-noise ratio. Identifies verbose 'normal operation' logs to remove while preserving high-signal logs (errors, warnings, important state changes). Helps keep console output useful and not overwhelming.",
+              "whenToUse": "Before commits, completing tasks, or when console output is cluttered with too many logs.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/log-signal-analyzer.zip"
+            },
+            {
+              "name": "component-splitter",
+              "purpose": "Splits oversized files into smaller, focused pieces. Handles Vue SFCs, JavaScript, TypeScript, CSS, and PostCSS. Analyzes the file's import graph, proposes a split plan by visual section (header, sidebar, form), then extracts, wires imports, and verifies the build before cleaning up.",
+              "whenToUse": "When a component or file has grown too large and needs to be broken into smaller, focused pieces. Invoke with /split.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/component-splitter.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Project Management Skills",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Three skills for planning, organizing, and documenting development work."
+        },
+        {
+          "type": "item-list",
+          "value": [
+            {
+              "name": "project-planning",
+              "purpose": "Creates standardized, structured project plan documents with consistent formatting, appropriate detail levels, and clear implementation steps. Plans are stored in /docs/ with kebab-case naming and include executive summaries after phase completion. Helps teams stay organized and aligned on complex projects.",
+              "whenToUse": "Creating technical plans, feature specifications, refactoring plans, or any project documentation requiring structured implementation steps.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/project-planning.zip"
+            },
+            {
+              "name": "step-by-step-execution",
+              "purpose": "Structured workflow for complex tasks requiring deliberate planning, step-by-step execution with pros/cons analysis, and built-in testing. Particularly valuable for debugging, refactoring, system integration, or building complex features where incremental validation prevents cascading errors.",
+              "whenToUse": "Tasks involve multiple interdependent steps, code modifications, file operations, or any work where incremental validation prevents cascading errors.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/step-by-step-execution.zip"
+            },
+            {
+              "name": "skill-developer",
+              "purpose": "Create and manage Claude Code skills following Anthropic best practices. Covers skill structure, YAML frontmatter, trigger types (keywords, intent patterns, file paths), enforcement levels, hook mechanisms, session tracking, and the 500-line rule. Essential for teams that want to create custom skills.",
+              "whenToUse": "Creating new skills, modifying skill-rules.json, understanding trigger patterns, working with hooks, debugging skill activation, or implementing progressive disclosure.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/skill-developer.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Development Workflow Skills",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Four skills that improve daily development workflows and maintain project standards."
+        },
+        {
+          "type": "item-list",
+          "value": [
+            {
+              "name": "commit-message-helper",
+              "purpose": "Helps write conventional commit messages following Design Studio standards. Ensures proper format, imperative mood, and clear descriptions. Makes commit history readable and enables automated changelog generation.",
+              "whenToUse": "Creating commits. Claude will guide you to write clear, standardized commit messages.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/commit-message-helper.zip"
+            },
+            {
+              "name": "component-dependency-enforcer",
+              "purpose": "Prevents shared/reusable components from importing feature-specific state. Enforces proper data flow via props and events. Keeps components truly reusable and prevents tight coupling that makes code hard to maintain.",
+              "whenToUse": "Creating or refactoring shared components. Ensures components stay generic and don't become dependent on specific features.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/component-dependency-enforcer.zip"
+            },
+            {
+              "name": "doc-sync-enforcer",
+              "purpose": "Ensures documentation matches code when committing or pushing changes. Automatically creates or updates docs for prototypes, environments, and shared components. Prevents the common problem of documentation drifting out of sync with code.",
+              "whenToUse": "Committing changes that affect public APIs, component interfaces, or any code that others will use.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/doc-sync-enforcer.zip"
+            },
+            {
+              "name": "houston-enforcer",
+              "purpose": "Enforces Houston CLI usage for prototype creation instead of manual file creation. Ensures all prototypes follow the same structure and include proper metadata. Works hand-in-hand with Houston CLI to maintain consistency.",
+              "whenToUse": "Creating new prototypes or project structures. Claude will remind you to use Houston instead of creating files manually.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/houston-enforcer.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Session & Workflow Skills",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Three skills for managing work sessions, loading context, and starting your day with a structured overview."
+        },
+        {
+          "type": "item-list",
+          "value": [
+            {
+              "name": "start-session",
+              "purpose": "Starts a work session by finding the plan file for the current branch, cross-referencing with git history and GitHub, and loading repo context. Gets you back up to speed quickly so you can resume work without hunting for where you left off.",
+              "whenToUse": "Beginning a coding session on a branch with an existing plan. Especially useful when picking up work after a break or switching between branches.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/start-session.zip"
+            },
+            {
+              "name": "end-session",
+              "purpose": "Closes out a work session by finding or creating the plan file for the current branch, enforcing PLAN-<branch>.md naming and standard structure, and updating progress and next steps based on what happened during the session.",
+              "whenToUse": "Wrapping up a coding session. Captures what you accomplished and what's next so your future self (or teammates) can pick up seamlessly.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/end-session.zip"
+            },
+            {
+              "name": "morning-brief",
+              "purpose": "Generates a daily morning brief compiling your Google Calendar meetings, Jira tasks, active Claude Code sessions, and GitHub review requests into a single structured Markdown overview of your day.",
+              "whenToUse": "Start of your workday. Run /morning to get a quick snapshot of meetings, tasks, active projects, and pending code reviews.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/morning-brief.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Other Skills",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Recently added skills. Move these to a named category by editing claude-skills.json."
+        },
+        {
+          "type": "item-list",
+          "value": [
+            {
+              "name": "context-discovery",
+              "purpose": "Fallback project discovery for repos without a CLAUDE.md. Discovers stack, commands, architecture, and tools, then writes a PROJECT-CONTEXT.md cache. Only runs when no CLAUDE.md exists. Cache refreshes weekly.",
+              "whenToUse": "Fallback discovery for projects that don't have a CLAUDE.md.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/context-discovery.zip"
+            },
+            {
+              "name": "shaping",
+              "purpose": "Shape a feature before building it. Iterate on both the problem (requirements) and solution (shapes) before committing to implementation. Use when facing new features, ambiguous requests, or multiple valid approaches. Produces fit checks, breadboards, and vertical slices.",
+              "whenToUse": "A structured approach for collaboratively defining problems and exploring solution options.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/shaping.zip"
+            },
+            {
+              "name": "dialtone-check",
+              "purpose": "Scan files for Dialtone design system compliance — find raw px values, hardcoded colors, and missing tokens. Use proactively when writing or reviewing UI code with custom CSS.",
+              "whenToUse": "Scans `.vue`, `.css`, and `.scss` files for hardcoded values that should use Dialtone design tokens instead.",
+              "download": "https://dialpad.github.io/design-tools/downloads/skills/dialtone-check.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How to Install Skills",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Three ways to install skills. Method 1 (Download ZIP) is easiest for trying individual skills. All skills install to .claude/skills/ in your project folder."
+        },
+        {
+          "type": "text",
+          "value": "Method 1: Download Individual ZIP (Recommended)"
+        },
+        {
+          "type": "text",
+          "value": "Download just the skills you want. No need to clone the entire repository."
+        },
+        {
+          "type": "list",
+          "value": [
+            "Click the download button above for the skill you want",
+            "Extract the ZIP file",
+            "Move the extracted folder to .claude/skills/ in your project",
+            "Reload Claude Code by typing /reload or restarting"
+          ]
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "bash",
+            "code": "# Example: Installing dialtone-patterns skill\n# 1. Download from the website\n# 2. Extract the ZIP\n# 3. Move to your project:\nmkdir -p .claude/skills\nmv ~/Downloads/dialtone-patterns .claude/skills/\n\n# Verify it's there:\nls .claude/skills/dialtone-patterns\n# Should show: SKILL.md"
+          }
+        },
+        {
+          "type": "text",
+          "value": "Method 2: Install All Skills at Once"
+        },
+        {
+          "type": "text",
+          "value": "Clone the repository to get all 18 skills in one step."
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "bash",
+            "code": "# Clone the design-tools repository\ngit clone https://github.com/dialpad/design-tools.git\n\n# Copy all skills to your project\ncd your-project\nmkdir -p .claude/skills\ncp -r /path/to/design-tools/claude-skills/.claude/skills/* .claude/skills/\n\n# Verify all skills are installed:\nls .claude/skills\n# Should show all 18 skill directories"
+          }
+        },
+        {
+          "type": "text",
+          "value": "Method 3: Command Line Download (One Command)"
+        },
+        {
+          "type": "text",
+          "value": "Download and install with a single terminal command."
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "bash",
+            "code": "# Replace 'dialtone-patterns' with any skill name\ncurl -L https://dialpad.github.io/design-tools/downloads/skills/dialtone-patterns.zip | \\\n  sh -c 'mkdir -p .claude/skills && cd .claude/skills && unzip -o -'"
+          }
+        }
+      ]
+    },
+    {
+      "title": "How Skills Work",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Skills activate automatically based on what you're doing. You don't manually turn them on - Claude detects when they're needed and applies them."
+        },
+        {
+          "type": "text",
+          "value": "How activation works:"
+        },
+        {
+          "type": "list",
+          "value": [
+            "Keyword triggers: Skill activates when you mention specific words (e.g., 'commit message' loads commit-message-helper)",
+            "File patterns: Editing certain files activates related skills (e.g., .vue files trigger frontend-dev-guidelines)",
+            "Intent detection: Planning a feature automatically suggests project-planning structure",
+            "Progressive disclosure: Brief reminders for simple tasks, detailed guidance for complex ones"
+          ]
+        },
+        {
+          "type": "text",
+          "value": "You'll know a skill is active when Claude follows specific patterns or checks certain things automatically. For example, with code-reuse-enforcer active, Claude will search existing code before writing new functions."
+        }
+      ]
+    },
+    {
+      "title": "Real Examples",
+      "blocks": [
+        {
+          "type": "text",
+          "value": "Example 1: Clean Debug Logging"
+        },
+        {
+          "type": "text",
+          "value": "Without debug-logger-enforcer skill, console.log statements stay in production code. With the skill, Claude uses a centralized logger that only runs when DEBUG mode is enabled."
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "javascript",
+            "code": "// Before (without skill)\nconsole.log('User clicked button')\nconsole.log('Fetching data...')\nconsole.log('Data received:', data)\n\n// After (with debug-logger-enforcer)\nimport { debugLog } from './utils/debugLogger'\n\n// Only logs when DEBUG flag is enabled\ndebugLog('User clicked button')\ndebugLog('Fetching data...')\ndebugLog('Data received:', data)"
+          }
+        },
+        {
+          "type": "text",
+          "value": "Result: Clean production console, easy debugging in development."
+        },
+        {
+          "type": "text",
+          "value": "Example 2: Better Commit Messages"
+        },
+        {
+          "type": "text",
+          "value": "Without commit-message-helper, commits are vague and unhelpful. With the skill, Claude enforces conventional format with clear descriptions."
+        },
+        {
+          "type": "code",
+          "value": {
+            "language": "bash",
+            "code": "# Before (without skill)\ngit commit -m \"fixed bug\"\ngit commit -m \"updated component\"\ngit commit -m \"changes\"\n\n# After (with commit-message-helper)\ngit commit -m \"fix(auth): prevent token expiration on page refresh\"\ngit commit -m \"feat(ui): add dark mode toggle to settings\"\ngit commit -m \"refactor(api): extract error handling to middleware\""
+          }
+        },
+        {
+          "type": "text",
+          "value": "Result: Clear commit history, automated changelogs, better team communication."
+        },
+        {
+          "type": "text",
+          "value": "Example 3: Avoid Duplicate Code"
+        },
+        {
+          "type": "text",
+          "value": "Scenario: You need a function to format phone numbers. Without code-reuse-enforcer, Claude might write a new formatPhone() function immediately. With the skill, Claude first searches existing code and discovers you already have phoneFormatter.js utility."
+        },
+        {
+          "type": "text",
+          "value": "Result: Uses existing code instead of creating duplicates. Keeps codebase clean and maintainable."
+        }
+      ]
+    }
+  ]
+}

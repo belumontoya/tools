@@ -1,0 +1,3847 @@
+{
+  "DtItemLayout": {
+    "tag": "dt-item-layout",
+    "import": "import { DtItemLayout } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "as",
+        "type": "string",
+        "default": "div",
+        "description": "Set this prop to render layout as a specific HTML element."
+      },
+      {
+        "name": "bottomClass",
+        "type": "string",
+        "default": "''",
+        "description": "Set the class for the bottom section."
+      },
+      {
+        "name": "contentClass",
+        "type": "string",
+        "default": "''",
+        "description": "Set the class for the content section."
+      },
+      {
+        "name": "leftClass",
+        "type": "string",
+        "default": "''",
+        "description": "Set the class for the left section."
+      },
+      {
+        "name": "rightClass",
+        "type": "string",
+        "default": "''",
+        "description": "Set the class for the right section."
+      },
+      {
+        "name": "selectedClass",
+        "type": "string",
+        "default": "''",
+        "description": "Set the class for the selected section."
+      },
+      {
+        "name": "subtitleClass",
+        "type": "string",
+        "default": "''",
+        "description": "Set the class for the subtitle section."
+      },
+      {
+        "name": "titleClass",
+        "type": "string",
+        "default": "''",
+        "description": "Set the class for the title section."
+      },
+      {
+        "name": "unstyled",
+        "type": "boolean",
+        "default": false,
+        "description": "Set this prop to remove the default styling."
+      }
+    ],
+    "events": [],
+    "slots": [
+      {
+        "name": "left",
+        "description": "Slot for left content",
+        "content": "Slot for left content"
+      },
+      {
+        "name": "default",
+        "description": "Slot for main content",
+        "content": "Slot for main content"
+      },
+      {
+        "name": "subtitle",
+        "description": "Slot for content below main content",
+        "content": "Slot for content below main content"
+      },
+      {
+        "name": "bottom",
+        "description": "Slot for content below subtitle",
+        "content": "Slot for content below subtitle"
+      },
+      {
+        "name": "right",
+        "description": "Slot for right content",
+        "content": "Slot for right content"
+      },
+      {
+        "name": "selected",
+        "description": "Slot for selected icon",
+        "content": "Slot for selected icon"
+      }
+    ]
+  },
+  "DtRootLayout": {
+    "tag": "dt-root-layout",
+    "import": "import { DtRootLayout } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "fixed",
+        "type": "boolean",
+        "default": true,
+        "description": "When true, the header, footer and sidebar will be locked in position and the content will be scrollable. When false the header, footer and sidebar will scroll out of view.."
+      },
+      {
+        "name": "headerClass",
+        "type": "string|array|object",
+        "default": "d-h64 d-bgc-purple-100",
+        "description": "Set this prop to render layout as a specific HTML element."
+      },
+      {
+        "name": "headerHeight",
+        "type": "string",
+        "default": "64px",
+        "description": "Set this prop to render layout as a specific HTML element."
+      },
+      {
+        "name": "headerSticky",
+        "type": "boolean",
+        "default": false,
+        "description": "Set this prop to render layout as a specific HTML element."
+      },
+      {
+        "name": "bodyClass",
+        "type": "string|array|object",
+        "default": "''",
+        "description": "Additional class name for the body."
+      },
+      {
+        "name": "contentClass",
+        "type": "string|array|object",
+        "default": "d-w128 d-h100p d-bgc-black-100",
+        "description": "Additional class name for the content element."
+      },
+      {
+        "name": "sidebarClass",
+        "type": "string|array|object",
+        "default": "''",
+        "description": "Set this prop to render layout as a specific HTML element."
+      },
+      {
+        "name": "sidebarWidth",
+        "type": "string",
+        "default": "256px",
+        "description": "Set this prop to render layout as a specific HTML element."
+      },
+      {
+        "name": "sidebarPosition",
+        "type": "string",
+        "default": "left",
+        "description": "Set this prop to render layout as a specific HTML element."
+      },
+      {
+        "name": "footerClass",
+        "type": "string|array|object",
+        "default": "d-h64 d-bgc-gold-100",
+        "description": "Set this prop to render layout as a specific HTML element."
+      },
+      {
+        "name": "footerHeight",
+        "type": "string",
+        "default": "64px",
+        "description": "Set this prop to render layout as a specific HTML element."
+      },
+      {
+        "name": "responsiveBreakpoint",
+        "type": "string",
+        "default": null,
+        "description": "Set this prop to render layout as a specific HTML element."
+      }
+    ],
+    "events": [],
+    "slots": [
+      {
+        "name": "header",
+        "description": "Slot for header content, be sure to set a height on the element inside this",
+        "content": "Slot for header content, be sure to set a height on the element inside this"
+      },
+      {
+        "name": "sidebar",
+        "description": "Slot for sidebar content, be sure to set a width on the element within this.",
+        "content": "Slot for sidebar content, be sure to set a width on the element within this."
+      },
+      {
+        "name": "default",
+        "description": "Slot for the main content",
+        "content": "Slot for the main content"
+      },
+      {
+        "name": "footer",
+        "description": "Slot for footer content, be sure to set a height on the element inside this",
+        "content": "Slot for footer content, be sure to set a height on the element inside this"
+      }
+    ]
+  },
+  "DtStack": {
+    "tag": "dt-stack",
+    "import": "import { DtStack } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "direction",
+        "type": "string|object",
+        "default": "column"
+      },
+      {
+        "name": "as",
+        "type": "string",
+        "default": "div"
+      },
+      {
+        "name": "gap",
+        "type": "string|object",
+        "default": "0"
+      },
+      {
+        "name": "class",
+        "type": "string",
+        "default": "d-ba d-bc-purple-400"
+      }
+    ],
+    "events": [],
+    "slots": [
+      {
+        "name": "default",
+        "description": "Slot for main content",
+        "content": "Slot for main content"
+      }
+    ]
+  },
+  "DtCard": {
+    "tag": "dt-card",
+    "import": "import { DtCard } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "maxHeight",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "containerClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "contentClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "headerClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "footerClass",
+        "type": "string|array|object",
+        "default": "''"
+      }
+    ],
+    "events": [],
+    "slots": [
+      {
+        "name": "header",
+        "description": "slot for header content",
+        "content": "slot for header content"
+      },
+      {
+        "name": "content",
+        "description": "slot for main content",
+        "content": "slot for main content"
+      },
+      {
+        "name": "footer",
+        "description": "slot for footer content",
+        "content": "slot for footer content"
+      }
+    ]
+  },
+  "DtCollapsible": {
+    "tag": "dt-collapsible",
+    "import": "import { DtCollapsible } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "anchorText",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "open",
+        "type": "boolean",
+        "default": null
+      },
+      {
+        "name": "id",
+        "type": "string",
+        "default": "dc01"
+      },
+      {
+        "name": "elementType",
+        "type": "string",
+        "default": "div"
+      },
+      {
+        "name": "contentElementType",
+        "type": "string",
+        "default": "div"
+      },
+      {
+        "name": "anchorClass",
+        "type": "string|array|object",
+        "default": null
+      },
+      {
+        "name": "contentClass",
+        "type": "string|array|object",
+        "default": null
+      },
+      {
+        "name": "maxWidth",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "maxHeight",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "ariaLabel",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "ariaLabelledBy",
+        "type": "string",
+        "default": null
+      }
+    ],
+    "events": [
+      {
+        "name": "update:open",
+        "type": "undefined"
+      },
+      {
+        "name": "opened",
+        "type": "Boolean"
+      }
+    ],
+    "slots": [
+      {
+        "name": "anchor",
+        "description": "Slot for the anchor element that toggles the collapsible content",
+        "content": "Slot for the anchor element that toggles the collapsible content"
+      },
+      {
+        "name": "content",
+        "description": "Slot for the collapsible element that is expanded by the anchor",
+        "content": "Slot for the collapsible element that is expanded by the anchor"
+      }
+    ]
+  },
+  "DtPopover": {
+    "tag": "dt-popover",
+    "import": "import { DtPopover } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "visuallyHiddenClose",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "visuallyHiddenCloseLabel",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "open",
+        "type": "boolean",
+        "default": null
+      },
+      {
+        "name": "openOnContext",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "elementType",
+        "type": "string",
+        "default": "div"
+      },
+      {
+        "name": "transition",
+        "type": "string",
+        "default": "fade"
+      },
+      {
+        "name": "role",
+        "type": "string",
+        "default": "dialog"
+      },
+      {
+        "name": "ariaLabelledby",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "ariaLabel",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "closeButtonProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "padding",
+        "type": "string",
+        "default": "large"
+      },
+      {
+        "name": "contentClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "contentWidth",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "contentAppear",
+        "type": "boolean",
+        "default": null
+      },
+      {
+        "name": "contentTabindex",
+        "type": "Number || null",
+        "default": "-1"
+      },
+      {
+        "name": "externalAnchor",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "id",
+        "type": "string",
+        "default": "dp01"
+      },
+      {
+        "name": "offset",
+        "type": "array",
+        "default": [
+          0,
+          4
+        ]
+      },
+      {
+        "name": "hideOnClick",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "modal",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "fallbackPlacements",
+        "type": "array",
+        "default": "none"
+      },
+      {
+        "name": "placement",
+        "type": "string",
+        "default": "bottom-end"
+      },
+      {
+        "name": "tether",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "sticky",
+        "type": "boolean|string",
+        "default": "false"
+      },
+      {
+        "name": "maxHeight",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "maxWidth",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "showCloseButton",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "headerClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "footerClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "dialogClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "initialFocusElement",
+        "type": "string|HTMLElement",
+        "default": "'first'"
+      },
+      {
+        "name": "openWithArrowKeys",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "appendTo",
+        "type": "HTMLElement|string",
+        "default": "'body'"
+      },
+      {
+        "name": "hovercard",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "timer",
+        "type": "object|null",
+        "default": null
+      }
+    ],
+    "events": [
+      {
+        "name": "keydown",
+        "type": "KeyboardEvent"
+      },
+      {
+        "name": "update:open",
+        "type": "undefined"
+      },
+      {
+        "name": "opened",
+        "type": "Boolean | Array"
+      }
+    ],
+    "slots": [
+      {
+        "name": "anchor",
+        "description": "Anchor element that activates the popover. Usually a button.",
+        "content": "Anchor element that activates the popover. Usually a button."
+      },
+      {
+        "name": "headerContent",
+        "description": "Slot for popover header content",
+        "content": "Slot for popover header content"
+      },
+      {
+        "name": "content",
+        "description": "Slot for the content that is displayed in the popover when it is open.",
+        "content": "Slot for the content that is displayed in the popover when it is open."
+      },
+      {
+        "name": "footerContent",
+        "description": "Slot for the footer content.",
+        "content": "Slot for the footer content."
+      }
+    ]
+  },
+  "DtCheckbox": {
+    "tag": "dt-checkbox",
+    "import": "import { DtCheckbox } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "label",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "v-model",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "disabled",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "validationState",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "inputClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "labelClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "descriptionClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "labelChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "descriptionChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "indeterminate",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "value",
+        "type": "string|number|boolean",
+        "default": null
+      },
+      {
+        "name": "messagesClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "messagesChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "showMessages",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "messages",
+        "type": "array",
+        "default": []
+      }
+    ],
+    "events": [
+      {
+        "name": "input",
+        "type": "Boolean"
+      },
+      {
+        "name": "focusin",
+        "type": "FocusEvent"
+      },
+      {
+        "name": "focusout",
+        "type": "FocusEvent"
+      }
+    ],
+    "slots": [
+      {
+        "name": "default",
+        "description": "slot for Checkbox Label",
+        "content": "slot for Checkbox Label"
+      },
+      {
+        "name": "description",
+        "description": "slot for Checkbox Description",
+        "content": "slot for Checkbox Description"
+      }
+    ]
+  },
+  "DtCheckboxGroup": {
+    "tag": "dt-checkbox-group",
+    "import": "import { DtCheckboxGroup } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "id",
+        "type": "string",
+        "default": "dcg01"
+      },
+      {
+        "name": "value",
+        "type": "unknown",
+        "default": null
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "legend",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "disabled",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "messages",
+        "type": "array",
+        "default": []
+      },
+      {
+        "name": "showMessages",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "legendClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "messagesClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "legendChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "messagesChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "dataQaGroup",
+        "type": "string",
+        "default": "checkbox-group"
+      },
+      {
+        "name": "dataQaGroupLegend",
+        "type": "string",
+        "default": "checkbox-group-legend"
+      },
+      {
+        "name": "dataQaGroupMessages",
+        "type": "string",
+        "default": "checkbox-group-messages"
+      },
+      {
+        "name": "v-model",
+        "type": "array",
+        "default": []
+      }
+    ],
+    "events": [
+      {
+        "name": "input",
+        "type": "Array"
+      }
+    ],
+    "slots": [
+      {
+        "name": "legend",
+        "description": "slot for Input Group Legend",
+        "content": "slot for Input Group Legend"
+      },
+      {
+        "name": "default",
+        "description": "slot for Input Group Components",
+        "content": "slot for Input Group Components"
+      }
+    ]
+  },
+  "DtInput": {
+    "tag": "dt-input",
+    "import": "import { DtInput } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "messagesClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "messagesChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "showMessages",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "messages",
+        "type": "array",
+        "default": []
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "default": "INPUT_TYPES.TEXT"
+      },
+      {
+        "name": "modelValue",
+        "type": "string|number",
+        "default": "''"
+      },
+      {
+        "name": "disabled",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "label",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "labelVisible",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "size",
+        "type": "string",
+        "default": "md"
+      },
+      {
+        "name": "inputClass",
+        "type": "string|object|array",
+        "default": "''"
+      },
+      {
+        "name": "inputWrapperClass",
+        "type": "string|object|array",
+        "default": "''"
+      },
+      {
+        "name": "currentLength",
+        "type": "number",
+        "default": null
+      },
+      {
+        "name": "retainWarning",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "validate",
+        "type": "object",
+        "default": null
+      },
+      {
+        "name": "hidden",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "events": [
+      {
+        "name": "input",
+        "type": "String"
+      },
+      {
+        "name": "blur",
+        "type": "FocusEvent"
+      },
+      {
+        "name": "clear",
+        "type": "unknown"
+      },
+      {
+        "name": "focus",
+        "type": "FocusEvent"
+      },
+      {
+        "name": "focusin",
+        "type": "FocusEvent"
+      },
+      {
+        "name": "focusout",
+        "type": "FocusEvent"
+      },
+      {
+        "name": "update:modelValue",
+        "type": "undefined"
+      },
+      {
+        "name": "update:length",
+        "type": "Number"
+      },
+      {
+        "name": "update:invalid",
+        "type": "Boolean"
+      }
+    ],
+    "slots": [
+      {
+        "name": "labelSlot",
+        "description": "Slot for label, defaults to label prop",
+        "content": "Slot for label, defaults to label prop"
+      },
+      {
+        "name": "description",
+        "description": "Slot for description, defaults to description prop",
+        "content": "Slot for description, defaults to description prop"
+      },
+      {
+        "name": "leftIcon",
+        "description": "Slot for left icon",
+        "content": "Slot for left icon"
+      },
+      {
+        "name": "rightIcon",
+        "description": "Slot for right icon",
+        "content": "Slot for right icon"
+      }
+    ]
+  },
+  "InputDecorator": {
+    "tag": "input-decorator",
+    "import": "import { InputDecorator } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "label",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "v-model",
+        "type": "string|number|boolean|object",
+        "default": null
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "disabled",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "validationState",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "inputClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "labelClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "descriptionClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "labelChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "descriptionChildProps",
+        "type": "object",
+        "default": {}
+      }
+    ],
+    "events": [
+      {
+        "name": "input",
+        "type": "String"
+      }
+    ],
+    "slots": [
+      {
+        "name": "default",
+        "description": "slot for Input Decorator Label",
+        "content": "slot for Input Decorator Label"
+      }
+    ]
+  },
+  "DtInputGroup": {
+    "tag": "dt-input-group",
+    "import": "import { DtInputGroup } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "id",
+        "type": "string",
+        "default": "dig01"
+      },
+      {
+        "name": "value",
+        "type": "string|number|boolean|object",
+        "default": null
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "legend",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "disabled",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "messages",
+        "type": "array",
+        "default": []
+      },
+      {
+        "name": "showMessages",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "legendClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "messagesClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "legendChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "messagesChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "dataQaGroup",
+        "type": "string",
+        "default": "input-group"
+      },
+      {
+        "name": "dataQaGroupLegend",
+        "type": "string",
+        "default": "input-group-legend"
+      },
+      {
+        "name": "dataQaGroupMessages",
+        "type": "string",
+        "default": "input-group-messages"
+      }
+    ],
+    "events": [
+      {
+        "name": "input",
+        "type": "KeyboardEvent"
+      }
+    ],
+    "slots": [
+      {
+        "name": "legend",
+        "description": "slot for Input Group Legend",
+        "content": "slot for Input Group Legend"
+      },
+      {
+        "name": "default",
+        "description": "slot for Input Group Components",
+        "content": "slot for Input Group Components"
+      }
+    ]
+  },
+  "DtRadio": {
+    "tag": "dt-radio",
+    "import": "import { DtRadio } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "label",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "v-model",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "disabled",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "validationState",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "inputClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "labelClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "descriptionClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "labelChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "descriptionChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "indeterminate",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "value",
+        "type": "string|number",
+        "default": "''"
+      },
+      {
+        "name": "messagesClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "messagesChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "showMessages",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "messages",
+        "type": "array",
+        "default": []
+      }
+    ],
+    "events": [
+      {
+        "name": "input",
+        "type": "String | Number"
+      },
+      {
+        "name": "focus",
+        "type": "FocusEvent"
+      },
+      {
+        "name": "focusin",
+        "type": "undefined"
+      },
+      {
+        "name": "focusout",
+        "type": "undefined"
+      },
+      {
+        "name": "click",
+        "type": "PointerEvent | KeyboardEvent"
+      }
+    ],
+    "slots": [
+      {
+        "name": "default",
+        "description": "slot for Radio Label",
+        "content": "slot for Radio Label"
+      },
+      {
+        "name": "description",
+        "description": "slot for Radio Description",
+        "content": "slot for Radio Description"
+      }
+    ]
+  },
+  "DtRadioGroup": {
+    "tag": "dt-radio-group",
+    "import": "import { DtRadioGroup } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "id",
+        "type": "string",
+        "default": "drg01"
+      },
+      {
+        "name": "value",
+        "type": "string|number|boolean|object",
+        "default": null
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "legend",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "disabled",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "messages",
+        "type": "array",
+        "default": []
+      },
+      {
+        "name": "showMessages",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "legendClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "messagesClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "legendChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "messagesChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "dataQaGroup",
+        "type": "string",
+        "default": "radio-group"
+      },
+      {
+        "name": "dataQaGroupLegend",
+        "type": "string",
+        "default": "radio-group-legend"
+      },
+      {
+        "name": "dataQaGroupMessages",
+        "type": "string",
+        "default": "radio-group-messages"
+      },
+      {
+        "name": "v-model",
+        "type": "string|number",
+        "default": "''"
+      }
+    ],
+    "events": [
+      {
+        "name": "input",
+        "type": "String | Number"
+      }
+    ],
+    "slots": [
+      {
+        "name": "legend",
+        "description": "slot for Input Group Legend",
+        "content": "slot for Input Group Legend"
+      },
+      {
+        "name": "default",
+        "description": "slot for Input Group Components",
+        "content": "slot for Input Group Components"
+      }
+    ]
+  },
+  "DtSelectMenu": {
+    "tag": "dt-select-menu",
+    "import": "import { DtSelectMenu } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "messagesClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "messagesChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "showMessages",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "messages",
+        "type": "array",
+        "default": []
+      },
+      {
+        "name": "label",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "options",
+        "type": "array",
+        "default": [
+          {
+            "value": "",
+            "label": "Please select one"
+          },
+          {
+            "value": "1",
+            "label": "Option 1"
+          },
+          {
+            "value": "2",
+            "label": "Option 2"
+          },
+          {
+            "value": "3",
+            "label": "Option 3"
+          }
+        ]
+      },
+      {
+        "name": "size",
+        "type": "string",
+        "default": "md"
+      },
+      {
+        "name": "labelClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "descriptionClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "selectClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "optionClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "labelChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "descriptionChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "optionChildProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "disabled",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "events": [
+      {
+        "name": "input",
+        "type": "String | Number"
+      },
+      {
+        "name": "change",
+        "type": "String | Number"
+      }
+    ],
+    "slots": [
+      {
+        "name": "label",
+        "description": "Slot for label, defaults to label prop",
+        "content": "Slot for label, defaults to label prop"
+      },
+      {
+        "name": "description",
+        "description": "Slot for description, defaults to description prop",
+        "content": "Slot for description, defaults to description prop"
+      },
+      {
+        "name": "default",
+        "description": "Slot for select menu options, defaults to options prop",
+        "content": "Slot for select menu options, defaults to options prop"
+      }
+    ]
+  },
+  "DtToggle": {
+    "tag": "dt-toggle",
+    "import": "import { DtToggle } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "id",
+        "type": "string",
+        "default": "dtg01"
+      },
+      {
+        "name": "disabled",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "v-model",
+        "type": "boolean|string",
+        "default": "false"
+      },
+      {
+        "name": "toggleOnClick",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "size",
+        "type": "string",
+        "default": "md"
+      },
+      {
+        "name": "showIcon",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "labelClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "labelChildProps",
+        "type": "object",
+        "default": {}
+      }
+    ],
+    "events": [
+      {
+        "name": "change",
+        "type": "Boolean"
+      }
+    ],
+    "slots": [
+      {
+        "name": "default",
+        "description": "Slot for the main content",
+        "content": "Slot for the main content"
+      }
+    ]
+  },
+  "DtBreadcrumbs": {
+    "tag": "dt-breadcrumbs",
+    "import": "import { DtBreadcrumbs } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "breadcrumbs",
+        "type": "array",
+        "default": [
+          {
+            "href": "#",
+            "label": "Root"
+          },
+          {
+            "href": "#",
+            "label": "Section"
+          },
+          {
+            "href": "#",
+            "label": "Section"
+          },
+          {
+            "href": "#",
+            "label": "Current Page",
+            "selected": true
+          }
+        ]
+      },
+      {
+        "name": "inverted",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "ariaLabel",
+        "type": "string",
+        "default": "breadcrumb"
+      }
+    ],
+    "events": [],
+    "slots": [
+      {
+        "name": "default",
+        "description": "default slot for breadcrumbs content",
+        "content": "default slot for breadcrumbs content"
+      }
+    ]
+  },
+  "DtPagination": {
+    "tag": "dt-pagination",
+    "import": "import { DtPagination } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "ariaLabel",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "totalPages",
+        "type": "number",
+        "default": "none"
+      },
+      {
+        "name": "prevAriaLabel",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "nextAriaLabel",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "pageNumberAriaLabel",
+        "type": "func",
+        "default": "none"
+      },
+      {
+        "name": "activePage",
+        "type": "number",
+        "default": 1
+      },
+      {
+        "name": "maxVisible",
+        "type": "number",
+        "default": 5
+      }
+    ],
+    "events": [
+      {
+        "name": "change",
+        "type": "Number"
+      }
+    ],
+    "slots": []
+  },
+  "DtTab": {
+    "tag": "dt-tab",
+    "import": "import { DtTab } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "id",
+        "type": "string",
+        "default": "dt01"
+      },
+      {
+        "name": "panelId",
+        "type": "string",
+        "default": "dt02"
+      },
+      {
+        "name": "label",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "selected",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "disabled",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "tabClass",
+        "type": "string|array|object",
+        "default": "''"
+      }
+    ],
+    "events": [
+      {
+        "name": "focus",
+        "type": "FocusEvent"
+      },
+      {
+        "name": "click",
+        "type": "PointerEvent | KeyboardEvent"
+      }
+    ],
+    "slots": [
+      {
+        "name": "default",
+        "description": "default slot, defaults contains dt-button",
+        "content": "default slot, defaults contains dt-button"
+      }
+    ]
+  },
+  "DtTabGroup": {
+    "tag": "dt-tab-group",
+    "import": "import { DtTabGroup } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "label",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "selected",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "disabled",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "inverted",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "borderless",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "size",
+        "type": "string",
+        "default": "default"
+      },
+      {
+        "name": "tabListClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "tabListChildProps",
+        "type": "object",
+        "default": {}
+      }
+    ],
+    "events": [
+      {
+        "name": "change",
+        "type": "Object"
+      }
+    ],
+    "slots": [
+      {
+        "name": "tabs",
+        "description": "Slot for Tabs",
+        "content": "Slot for Tabs"
+      },
+      {
+        "name": "default",
+        "description": "Default slot for Panel",
+        "content": "Default slot for Panel"
+      }
+    ]
+  },
+  "DtTabPanel": {
+    "tag": "dt-tab-panel",
+    "import": "import { DtTabPanel } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "id",
+        "type": "string",
+        "default": "dtp01"
+      },
+      {
+        "name": "tabId",
+        "type": "string",
+        "default": "dtp02"
+      },
+      {
+        "name": "hidden",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "tabPanelClass",
+        "type": "string|array|object",
+        "default": "''"
+      }
+    ],
+    "events": [],
+    "slots": [
+      {
+        "name": "default",
+        "description": "Default slot for Tab Panel",
+        "content": "Default slot for Tab Panel"
+      }
+    ]
+  },
+  "DtButton": {
+    "tag": "dt-button",
+    "import": "import { DtButton } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "circle",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "iconPosition",
+        "type": "string",
+        "default": "left"
+      },
+      {
+        "name": "importance",
+        "type": "string",
+        "default": "primary"
+      },
+      {
+        "name": "link",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "linkKind",
+        "type": "string",
+        "default": "default"
+      },
+      {
+        "name": "linkInverted",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "disabled",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "default": "button"
+      },
+      {
+        "name": "width",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "size",
+        "type": "string",
+        "default": "md"
+      },
+      {
+        "name": "labelClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "loading",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "kind",
+        "type": "string",
+        "default": "default"
+      },
+      {
+        "name": "assertiveOnFocus",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "active",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "events": [
+      {
+        "name": "focusin",
+        "type": "FocusEvent"
+      },
+      {
+        "name": "focusout",
+        "type": "FocusEvent"
+      }
+    ],
+    "slots": [
+      {
+        "name": "icon",
+        "description": "Button icon",
+        "content": "Button icon"
+      },
+      {
+        "name": "default",
+        "description": "Content within button",
+        "content": "Content within button"
+      }
+    ]
+  },
+  "DtButtonGroup": {
+    "tag": "dt-button-group",
+    "import": "import { DtButtonGroup } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "alignment",
+        "type": "string",
+        "default": "start"
+      }
+    ],
+    "events": [],
+    "slots": [
+      {
+        "name": "default",
+        "description": "Default slot for button items",
+        "content": "Default slot for button items"
+      }
+    ]
+  },
+  "DtDropdown": {
+    "tag": "dt-dropdown",
+    "import": "import { DtDropdown } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "visuallyHiddenClose",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "visuallyHiddenCloseLabel",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "open",
+        "type": "boolean",
+        "default": null
+      },
+      {
+        "name": "openOnContext",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "padding",
+        "type": "string",
+        "default": "small"
+      },
+      {
+        "name": "modal",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "contentWidth",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "maxHeight",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "maxWidth",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "listId",
+        "type": "string",
+        "default": "function() { return getUniqueString(); }"
+      },
+      {
+        "name": "navigationType",
+        "type": "string",
+        "default": "LIST_ITEM_NAVIGATION_TYPES.ARROW_KEYS"
+      },
+      {
+        "name": "fallbackPlacements",
+        "type": "array",
+        "default": "none"
+      },
+      {
+        "name": "placement",
+        "type": "string",
+        "default": "bottom"
+      },
+      {
+        "name": "onBeginningOfList",
+        "type": "func",
+        "default": null
+      },
+      {
+        "name": "onEndOfList",
+        "type": "func",
+        "default": null
+      },
+      {
+        "name": "listClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "appendTo",
+        "type": "HTMLElement|string",
+        "default": "'body'"
+      },
+      {
+        "name": "tether",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "transition",
+        "type": "string",
+        "default": "fade"
+      }
+    ],
+    "events": [
+      {
+        "name": "keydown",
+        "type": "KeyboardEvent"
+      },
+      {
+        "name": "highlight",
+        "type": "Number"
+      },
+      {
+        "name": "update:open",
+        "type": "unknown"
+      },
+      {
+        "name": "opened",
+        "type": "Boolean | Array"
+      }
+    ],
+    "slots": [
+      {
+        "name": "anchor",
+        "description": "Anchor element that activates the dropdown",
+        "content": "Anchor element that activates the dropdown"
+      },
+      {
+        "name": "list",
+        "description": "Slot for the list component",
+        "content": "Slot for the list component"
+      }
+    ]
+  },
+  "DtSplitButton": {
+    "tag": "dt-split-button",
+    "import": "import { DtSplitButton } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "alphaActive",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "alphaAriaLabel",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "alphaIconPosition",
+        "type": "string",
+        "default": "left"
+      },
+      {
+        "name": "alphaLabelClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "alphaLoading",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "alphaTooltipText",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "assertiveOnFocus",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "disabled",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "dropdownPlacement",
+        "type": "string",
+        "default": "bottom-end"
+      },
+      {
+        "name": "importance",
+        "type": "string",
+        "default": "primary"
+      },
+      {
+        "name": "kind",
+        "type": "string",
+        "default": "default"
+      },
+      {
+        "name": "omegaActive",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "omegaAriaLabel",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "omegaId",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "omegaTooltipText",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "size",
+        "type": "string",
+        "default": "md"
+      },
+      {
+        "name": "width",
+        "type": "string",
+        "default": null
+      }
+    ],
+    "events": [
+      {
+        "name": "alpha-clicked",
+        "type": "PointerEvent | KeyboardEvent"
+      },
+      {
+        "name": "omega-clicked",
+        "type": "PointerEvent | KeyboardEvent"
+      }
+    ],
+    "slots": [
+      {
+        "name": "alphaIcon",
+        "description": "Alpha (left) button icon slot",
+        "content": "Alpha (left) button icon slot"
+      },
+      {
+        "name": "default",
+        "description": "Default content slot",
+        "content": "Default content slot"
+      },
+      {
+        "name": "omega",
+        "description": "Omega (right) content slot, overrides omega button styling and functionality completely",
+        "content": "Omega (right) content slot, overrides omega button styling and functionality completely"
+      },
+      {
+        "name": "omegaIcon",
+        "description": "Omega (right) button icon slot",
+        "content": "Omega (right) button icon slot"
+      },
+      {
+        "name": "dropdownList",
+        "description": "Built-in dropdown content slot, use of dt-list-item is highly recommended here.",
+        "content": "Built-in dropdown content slot, use of dt-list-item is highly recommended here."
+      }
+    ]
+  },
+  "DtBadge": {
+    "tag": "dt-badge",
+    "import": "import { DtBadge } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "iconSize",
+        "type": "string",
+        "default": "200",
+        "description": "The size of the left and right icons."
+      },
+      {
+        "name": "text",
+        "type": "string",
+        "default": "''",
+        "description": "Text for the badge content"
+      },
+      {
+        "name": "kind",
+        "type": "string",
+        "default": "label",
+        "description": "The kind of badge which determines the styling"
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "default": "default",
+        "description": "Color for the badge background"
+      },
+      {
+        "name": "decoration",
+        "type": "string",
+        "default": "none",
+        "description": "Decoration for the badge. This can be only used with kind: label and type: default with no left and right icons"
+      },
+      {
+        "name": "labelClass",
+        "type": "string|array|object",
+        "default": "''",
+        "description": "Used to customize the label container"
+      },
+      {
+        "name": "subtle",
+        "type": "boolean",
+        "default": false,
+        "description": "Shows a subtle appearance for the badge Currently only affects the badge when type is bulletin."
+      },
+      {
+        "name": "outlined",
+        "type": "boolean",
+        "default": false,
+        "description": "Outlines the badge with a border"
+      }
+    ],
+    "events": [],
+    "slots": [
+      {
+        "name": "leftIcon",
+        "description": "Slot for left icon, icon-size slot prop defaults to '200'",
+        "content": "Slot for left icon"
+      },
+      {
+        "name": "default",
+        "description": "Slot for badge content, defaults to text prop",
+        "content": "Slot for badge content"
+      },
+      {
+        "name": "rightIcon",
+        "description": "Slot for right icon, icon-size slot prop defaults to '200'",
+        "content": "Slot for right icon"
+      }
+    ]
+  },
+  "DtPresence": {
+    "tag": "dt-presence",
+    "import": "import { DtPresence } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "presence",
+        "type": "string",
+        "default": "active"
+      },
+      {
+        "name": "srText",
+        "type": "string",
+        "default": null
+      }
+    ],
+    "events": [],
+    "slots": []
+  },
+  "DtTooltip": {
+    "tag": "dt-tooltip",
+    "import": "import { DtTooltip } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "id",
+        "type": "string",
+        "default": "dtt01"
+      },
+      {
+        "name": "fallbackPlacements",
+        "type": "array",
+        "default": "none"
+      },
+      {
+        "name": "inverted",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "offset",
+        "type": "array",
+        "default": [
+          0,
+          12
+        ]
+      },
+      {
+        "name": "placement",
+        "type": "string",
+        "default": "top"
+      },
+      {
+        "name": "sticky",
+        "type": "boolean|string",
+        "default": "true"
+      },
+      {
+        "name": "appendTo",
+        "type": "HTMLElement|string",
+        "default": "'body'"
+      },
+      {
+        "name": "contentClass",
+        "type": "string|object|array",
+        "default": "''"
+      },
+      {
+        "name": "message",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "enabled",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "show",
+        "type": "boolean",
+        "default": null
+      },
+      {
+        "name": "transition",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "delay",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "theme",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "externalAnchor",
+        "type": "string",
+        "default": null
+      }
+    ],
+    "events": [
+      {
+        "name": "shown",
+        "type": "Boolean"
+      },
+      {
+        "name": "update:show",
+        "type": "undefined"
+      }
+    ],
+    "slots": [
+      {
+        "name": "anchor",
+        "description": "Slot for the anchor element",
+        "content": "Slot for the anchor element"
+      },
+      {
+        "name": "default",
+        "description": "Slot for the content, defaults to message prop",
+        "content": "Slot for the content, defaults to message prop"
+      }
+    ]
+  },
+  "DtBanner": {
+    "tag": "dt-banner",
+    "import": "import { DtBanner } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "visuallyHiddenClose",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "visuallyHiddenCloseLabel",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "titleId",
+        "type": "string",
+        "default": "function() { return utils.getUniqueString(); }"
+      },
+      {
+        "name": "contentId",
+        "type": "string",
+        "default": "function() { return utils.getUniqueString(); }"
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "important",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "pinned",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "kind",
+        "type": "string",
+        "default": "base"
+      },
+      {
+        "name": "closeButtonProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "hideClose",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "hideIcon",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "hideAction",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "dialogClass",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "backgroundImage",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "backgroundSize",
+        "type": "string",
+        "default": "cover"
+      }
+    ],
+    "events": [
+      {
+        "name": "close",
+        "type": "unknown"
+      }
+    ],
+    "slots": [
+      {
+        "name": "icon",
+        "description": "Slot for custom icon",
+        "content": "Slot for custom icon"
+      },
+      {
+        "name": "titleOverride",
+        "description": "Allows you to override the title, only use this if you need to override with something other than text. Otherwise use the \"title\" prop.",
+        "content": "Allows you to override the title, only use this if you need to override with something other than text. Otherwise use the \"title\" prop."
+      },
+      {
+        "name": "default",
+        "description": "the main textual content of the banner",
+        "content": "the main textual content of the banner"
+      },
+      {
+        "name": "action",
+        "description": "Enter a possible action for the user to take, such as a link to another page",
+        "content": "Enter a possible action for the user to take, such as a link to another page"
+      }
+    ]
+  },
+  "DtModal": {
+    "tag": "dt-modal",
+    "import": "import { DtModal } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "visuallyHiddenClose",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "visuallyHiddenCloseLabel",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "closeButtonProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "copy",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "describedById",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "labelledById",
+        "type": "string",
+        "default": "function () { return getUniqueString(); }"
+      },
+      {
+        "name": "show",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "bannerTitle",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "kind",
+        "type": "string",
+        "default": "default"
+      },
+      {
+        "name": "size",
+        "type": "string",
+        "default": "default"
+      },
+      {
+        "name": "modalClass",
+        "type": "string|object|array",
+        "default": "''"
+      },
+      {
+        "name": "dialogClass",
+        "type": "string|object|array",
+        "default": "''"
+      },
+      {
+        "name": "contentClass",
+        "type": "string|object|array",
+        "default": "''"
+      },
+      {
+        "name": "bannerKind",
+        "type": "string",
+        "default": "warning"
+      },
+      {
+        "name": "bannerClass",
+        "type": "string|object|array",
+        "default": "''"
+      },
+      {
+        "name": "hideClose",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "closeOnClick",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "fixedHeaderFooter",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "initialFocusElement",
+        "type": "string|HTMLElement",
+        "default": "'first'"
+      }
+    ],
+    "events": [
+      {
+        "name": "click",
+        "type": "PointerEvent | KeyboardEvent"
+      },
+      {
+        "name": "keydown",
+        "type": "KeyboardEvent"
+      },
+      {
+        "name": "update:show",
+        "type": "Boolean"
+      }
+    ],
+    "slots": [
+      {
+        "name": "banner",
+        "description": "Slot for the banner, defaults to bannerTitle prop",
+        "content": "Slot for the banner, defaults to bannerTitle prop"
+      },
+      {
+        "name": "header",
+        "description": "Slot for dialog header section, taking the place of any \"title\" text prop",
+        "content": "Slot for dialog header section, taking the place of any \"title\" text prop"
+      },
+      {
+        "name": "default",
+        "description": "Default slot for dialog body section, taking the place of any \"copy\" text prop",
+        "content": "Default slot for dialog body section, taking the place of any \"copy\" text prop"
+      },
+      {
+        "name": "footer",
+        "description": "Slot for dialog footer content, often containing cancel and confirm buttons.",
+        "content": "Slot for dialog footer content, often containing cancel and confirm buttons."
+      }
+    ]
+  },
+  "DtNotice": {
+    "tag": "dt-notice",
+    "import": "import { DtNotice } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "visuallyHiddenClose",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "visuallyHiddenCloseLabel",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "titleId",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "contentId",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "role",
+        "type": "string",
+        "default": "status"
+      },
+      {
+        "name": "important",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "kind",
+        "type": "string",
+        "default": "base"
+      },
+      {
+        "name": "closeButtonProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "hideClose",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "hideIcon",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "hideAction",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "truncateText",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "events": [
+      {
+        "name": "close",
+        "type": "unknown"
+      },
+      {
+        "name": "click",
+        "type": "PointerEvent | KeyboardEvent"
+      }
+    ],
+    "slots": [
+      {
+        "name": "icon",
+        "description": "Slot for custom icon",
+        "content": "Slot for custom icon"
+      },
+      {
+        "name": "titleOverride",
+        "description": "Allows you to override the title, only use this if you need",
+        "content": "Allows you to override the title, only use this if you need"
+      },
+      {
+        "name": "default",
+        "description": "the main textual content of the notice",
+        "content": "the main textual content of the notice"
+      },
+      {
+        "name": "action",
+        "description": "Enter a possible action for the user to take, such as a link to another page",
+        "content": "Enter a possible action for the user to take, such as a link to another page"
+      }
+    ]
+  },
+  "DtToast": {
+    "tag": "dt-toast",
+    "import": "import { DtToast } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "visuallyHiddenClose",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "visuallyHiddenCloseLabel",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "titleId",
+        "type": "string",
+        "default": "function() { return utils.getUniqueString(); }"
+      },
+      {
+        "name": "contentId",
+        "type": "string",
+        "default": "function() { return utils.getUniqueString(); }"
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "message",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "role",
+        "type": "string",
+        "default": "status"
+      },
+      {
+        "name": "kind",
+        "type": "string",
+        "default": "base"
+      },
+      {
+        "name": "important",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "show",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "closeButtonProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "hideClose",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "hideIcon",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "hideAction",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "duration",
+        "type": "number",
+        "default": null
+      }
+    ],
+    "events": [
+      {
+        "name": "close",
+        "type": "undefined"
+      },
+      {
+        "name": "click",
+        "type": "PointerEvent | KeyboardEvent"
+      },
+      {
+        "name": "update:show",
+        "type": "undefined"
+      }
+    ],
+    "slots": [
+      {
+        "name": "icon",
+        "description": "Slot for custom icon",
+        "content": "Slot for custom icon"
+      },
+      {
+        "name": "titleOverride",
+        "description": "Allows you to override the title, only use this if you need to override",
+        "content": "Allows you to override the title, only use this if you need to override"
+      },
+      {
+        "name": "default",
+        "description": "the main textual content of the toast",
+        "content": "the main textual content of the toast"
+      },
+      {
+        "name": "action",
+        "description": "Enter a possible action for the user to take, such as a link to another page",
+        "content": "Enter a possible action for the user to take, such as a link to another page"
+      }
+    ]
+  },
+  "DtValidationMessages": {
+    "tag": "dt-validation-messages",
+    "import": "import { DtValidationMessages } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "id",
+        "type": "string",
+        "default": "dvm01"
+      },
+      {
+        "name": "validationMessages",
+        "type": "array",
+        "default": [
+          {
+            "message": "Positive validation message",
+            "type": "success"
+          }
+        ]
+      },
+      {
+        "name": "showMessages",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "events": [],
+    "slots": []
+  },
+  "DtAvatar": {
+    "tag": "dt-avatar",
+    "import": "import { DtAvatar } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "id",
+        "type": "string",
+        "default": "da01"
+      },
+      {
+        "name": "seed",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "color",
+        "type": "string",
+        "default": "1200",
+        "description": "Set the avatar background to a specific color. If undefined will randomize the color which can be deterministic if the seed prop is set."
+      },
+      {
+        "name": "size",
+        "type": "string",
+        "default": "lg"
+      },
+      {
+        "name": "avatarClass",
+        "type": "string|array|object",
+        "default": "",
+        "description": "Used to customize the avatar container"
+      },
+      {
+        "name": "canvasClass",
+        "type": "string|array|object",
+        "default": "",
+        "description": "Set classes on the avatar canvas. Wrapper around the core avatar image"
+      },
+      {
+        "name": "iconClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "presence",
+        "type": "string",
+        "default": "active"
+      },
+      {
+        "name": "presenceProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "group",
+        "type": "number",
+        "default": "undefined",
+        "description": "Determines whether to show a group avatar. Limit to 2 digits max, more than 99 will be rendered as “99+”. if the number is 1 or less it would just show the regular avatar as if group had not been set."
+      },
+      {
+        "name": "overlayText",
+        "type": "string",
+        "default": 0
+      },
+      {
+        "name": "overlayClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "imageSrc",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "imageAlt",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "iconSize",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "fullName",
+        "type": "string",
+        "default": "",
+        "description": "Full name used to extract initials."
+      },
+      {
+        "name": "clickable",
+        "type": "boolean",
+        "default": false,
+        "description": "Makes the avatar focusable and clickable, emits a click event when clicked."
+      },
+      {
+        "name": "iconAriaLabel",
+        "type": "string",
+        "default": "none"
+      }
+    ],
+    "events": [
+      {
+        "name": "click",
+        "type": "PointerEvent | KeyboardEvent"
+      }
+    ],
+    "slots": [
+      {
+        "name": "icon",
+        "description": "Slot for avatar icon. It will display if no imageSrc is provided",
+        "content": "Slot for avatar icon. It will display if no imageSrc is provided"
+      },
+      {
+        "name": "overlayIcon",
+        "description": "Slot for overlay icon.",
+        "content": "Slot for overlay icon."
+      }
+    ]
+  },
+  "DtCodeblock": {
+    "tag": "dt-codeblock",
+    "import": "import { DtCodeblock } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "text",
+        "type": "string",
+        "default": "none"
+      }
+    ],
+    "events": [],
+    "slots": []
+  },
+  "DtDescriptionList": {
+    "tag": "dt-description-list",
+    "import": "import { DtDescriptionList } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "direction",
+        "type": "string",
+        "default": "row"
+      },
+      {
+        "name": "items",
+        "type": "array",
+        "default": [
+          {
+            "term": "Local time",
+            "description": "10:36 AM (PST)"
+          },
+          {
+            "term": "Dialpad",
+            "description": "(985) 241-8617"
+          },
+          {
+            "term": "work",
+            "description": "+1 604-900-7909"
+          },
+          {
+            "term": "email",
+            "description": "jackeline.na@dialpad.com"
+          }
+        ]
+      },
+      {
+        "name": "gap",
+        "type": "string",
+        "default": "400"
+      },
+      {
+        "name": "termClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "descriptionClass",
+        "type": "string|array|object",
+        "default": "''"
+      }
+    ],
+    "events": [],
+    "slots": []
+  },
+  "DtEmoji": {
+    "tag": "dt-emoji",
+    "import": "import { DtEmoji } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "code",
+        "type": "string",
+        "default": ":smile:"
+      },
+      {
+        "name": "size",
+        "type": "string",
+        "default": "500"
+      },
+      {
+        "name": "imgClass",
+        "type": "string|object|array",
+        "default": "''"
+      },
+      {
+        "name": "ariaLabel",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "showSkeleton",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "events": [],
+    "slots": []
+  },
+  "DtEmojiTextWrapper": {
+    "tag": "dt-emoji-text-wrapper",
+    "import": "import { DtEmojiTextWrapper } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "elementType",
+        "type": "string",
+        "default": "div"
+      },
+      {
+        "name": "size",
+        "type": "string",
+        "default": "500"
+      }
+    ],
+    "events": [],
+    "slots": [
+      {
+        "name": "default",
+        "description": "No description available",
+        "content": "Some text with :invalid-emoji: :smile: :cry: and \uD83D\uDE04, and custom emojis :octocat: :shipit:"
+      }
+    ]
+  },
+  "DtIcon": {
+    "tag": "dt-icon",
+    "import": "import { DtIcon } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "size",
+        "type": "string",
+        "default": "500"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "default": "user-plus"
+      },
+      {
+        "name": "ariaLabel",
+        "type": "string",
+        "default": "none"
+      }
+    ],
+    "events": [],
+    "slots": []
+  },
+  "DtLink": {
+    "tag": "dt-link",
+    "import": "import { DtLink } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "kind",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "inverted",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "events": [],
+    "slots": [
+      {
+        "name": "default",
+        "description": "Slot for main content",
+        "content": "Slot for main content"
+      }
+    ]
+  },
+  "DtListItem": {
+    "tag": "dt-list-item",
+    "import": "import { DtListItem } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "id",
+        "type": "string",
+        "default": "dlt01"
+      },
+      {
+        "name": "role",
+        "type": "string",
+        "default": "listitem"
+      },
+      {
+        "name": "elementType",
+        "type": "string",
+        "default": "li"
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "default": "custom"
+      },
+      {
+        "name": "navigationType",
+        "type": "string",
+        "default": "LIST_ITEM_NAVIGATION_TYPES.NONE"
+      },
+      {
+        "name": "selected",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "events": [
+      {
+        "name": "keydown",
+        "type": "KeyboardEvent"
+      },
+      {
+        "name": "mousemove",
+        "type": "MouseEvent"
+      },
+      {
+        "name": "mouseleave",
+        "type": "MouseEvent"
+      },
+      {
+        "name": "mousedown",
+        "type": "unknown"
+      },
+      {
+        "name": "click",
+        "type": "undefined"
+      }
+    ],
+    "slots": [
+      {
+        "name": "slotName",
+        "description": "named slots for custom list items",
+        "content": "named slots for custom list items"
+      },
+      {
+        "name": "default",
+        "description": "slot for the main content",
+        "content": "slot for the main content"
+      }
+    ]
+  },
+  "DtListItemGroup": {
+    "tag": "dt-list-item-group",
+    "import": "import { DtListItemGroup } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "id",
+        "type": "string",
+        "default": "dltg01"
+      },
+      {
+        "name": "heading",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "headingClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "listClass",
+        "type": "string|array|object",
+        "default": "''"
+      }
+    ],
+    "events": [],
+    "slots": [
+      {
+        "name": "headingSlot",
+        "description": "Slot for heading, will override heading prop.",
+        "content": "Slot for heading, will override heading prop."
+      },
+      {
+        "name": "default",
+        "description": "Slot for the list component",
+        "content": "Slot for the list component"
+      }
+    ]
+  },
+  "DtChip": {
+    "tag": "dt-chip",
+    "import": "import { DtChip } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "closeButtonProps",
+        "type": "object",
+        "default": {}
+      },
+      {
+        "name": "hideClose",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "size",
+        "type": "string",
+        "default": "md"
+      },
+      {
+        "name": "interactive",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "id",
+        "type": "string",
+        "default": "dc01"
+      },
+      {
+        "name": "ariaLabel",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "contentClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "labelClass",
+        "type": "string|array|object",
+        "default": "''"
+      }
+    ],
+    "events": [
+      {
+        "name": "close",
+        "type": "unknown"
+      },
+      {
+        "name": "click",
+        "type": "PointerEvent | KeyboardEvent"
+      },
+      {
+        "name": "keyup",
+        "type": "KeyboardEvent"
+      }
+    ],
+    "slots": [
+      {
+        "name": "icon",
+        "description": "slot for Chip icon",
+        "content": "slot for Chip icon"
+      },
+      {
+        "name": "avatar",
+        "description": "slot for Chip avatar",
+        "content": "slot for Chip avatar"
+      },
+      {
+        "name": "default",
+        "description": "slot for Content within chip",
+        "content": "slot for Content within chip"
+      }
+    ]
+  },
+  "DtCombobox": {
+    "tag": "dt-combobox",
+    "import": "import { DtCombobox } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "label",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "labelVisible",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "size",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "listId",
+        "type": "string",
+        "default": "function() { return getUniqueString(); }"
+      },
+      {
+        "name": "onBeginningOfList",
+        "type": "func",
+        "default": null
+      },
+      {
+        "name": "onEndOfList",
+        "type": "func",
+        "default": null
+      },
+      {
+        "name": "showList",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "listRenderedOutside",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "loading",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "emptyList",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "emptyStateMessage",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "emptyStateClass",
+        "type": "string|object|array",
+        "default": "''"
+      },
+      {
+        "name": "clickOnSelect",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "events": [
+      {
+        "name": "select",
+        "type": "Number"
+      },
+      {
+        "name": "escape",
+        "type": "unknown"
+      },
+      {
+        "name": "highlight",
+        "type": "Number"
+      },
+      {
+        "name": "opened",
+        "type": "Boolean"
+      }
+    ],
+    "slots": [
+      {
+        "name": "input",
+        "description": "Slot for the combobox input element",
+        "content": "Slot for the combobox input element"
+      },
+      {
+        "name": "emptyListItem",
+        "description": "No description available",
+        "content": "Default slot content"
+      },
+      {
+        "name": "list",
+        "description": "Slot for the combobox list element",
+        "content": "Slot for the combobox list element"
+      }
+    ]
+  },
+  "datepicker": {
+    "tag": "datepicker",
+    "import": "import { datepicker } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "prevMonthLabel",
+        "type": "String",
+        "default": "none"
+      },
+      {
+        "name": "nextMonthLabel",
+        "type": "String",
+        "default": "none"
+      },
+      {
+        "name": "prevYearLabel",
+        "type": "String",
+        "default": "none"
+      },
+      {
+        "name": "nextYearLabel",
+        "type": "String",
+        "default": "none"
+      },
+      {
+        "name": "selectDayLabel",
+        "type": "String",
+        "default": "none"
+      },
+      {
+        "name": "changeToLabel",
+        "type": "String",
+        "default": "none"
+      },
+      {
+        "name": "locale",
+        "type": "String",
+        "default": "'en-US'"
+      },
+      {
+        "name": "selectedDate",
+        "type": "Date",
+        "default": "() => (new Date())"
+      }
+    ],
+    "events": [
+      {
+        "name": "close-datepicker",
+        "type": "unknown"
+      },
+      {
+        "name": "selected-date",
+        "type": "Date"
+      }
+    ],
+    "slots": []
+  },
+  "emoji_picker": {
+    "tag": "emoji_picker",
+    "import": "import { emoji_picker } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "recentlyUsedEmojis",
+        "type": "Array",
+        "default": "[]"
+      },
+      {
+        "name": "searchPlaceholderLabel",
+        "type": "String",
+        "default": "none"
+      },
+      {
+        "name": "searchResultsLabel",
+        "type": "String",
+        "default": "none"
+      },
+      {
+        "name": "searchNoResultsLabel",
+        "type": "String",
+        "default": "none"
+      },
+      {
+        "name": "tabSetLabels",
+        "type": "Array",
+        "default": "none"
+      },
+      {
+        "name": "skinTone",
+        "type": "String",
+        "default": "'Default'"
+      },
+      {
+        "name": "skinSelectorButtonTooltipLabel",
+        "type": "String",
+        "default": "none"
+      },
+      {
+        "name": "searchQuery",
+        "type": "String",
+        "default": "''"
+      },
+      {
+        "name": "showSearch",
+        "type": "Boolean",
+        "default": "true"
+      }
+    ],
+    "events": [
+      {
+        "name": "selected-emoji",
+        "type": "unknown"
+      },
+      {
+        "name": "skin-tone",
+        "type": "unknown"
+      },
+      {
+        "name": "close",
+        "type": "unknown"
+      }
+    ],
+    "slots": []
+  },
+  "empty_state": {
+    "tag": "empty_state",
+    "import": "import { empty_state } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "size",
+        "type": "string",
+        "default": "lg"
+      },
+      {
+        "name": "headerText",
+        "type": "String",
+        "default": "none"
+      },
+      {
+        "name": "bodyText",
+        "type": "String",
+        "default": null
+      }
+    ],
+    "events": [],
+    "slots": [
+      {
+        "name": "illustration",
+        "description": "Slot for the illustration. Displays when size is 'lg' or 'md'. Overrides icon.",
+        "content": "Slot for the illustration. Displays when size is 'lg' or 'md'. Overrides icon."
+      },
+      {
+        "name": "icon",
+        "description": "Slot for the icon. Displayed if illustration is not provided.",
+        "content": "Slot for the icon. Displayed if illustration is not provided."
+      },
+      {
+        "name": "body",
+        "description": "No description available",
+        "content": "Default slot content"
+      }
+    ]
+  },
+  "hovercard": {
+    "tag": "hovercard",
+    "import": "import { hovercard } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "transition",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "fallbackPlacements",
+        "type": "array",
+        "default": "none"
+      },
+      {
+        "name": "placement",
+        "type": "string",
+        "default": "top-start"
+      },
+      {
+        "name": "padding",
+        "type": "string",
+        "default": "large"
+      },
+      {
+        "name": "offset",
+        "type": "array",
+        "default": [
+          0,
+          16
+        ]
+      },
+      {
+        "name": "id",
+        "type": "string",
+        "default": "dh01"
+      },
+      {
+        "name": "headerClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "footerClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "dialogClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "contentClass",
+        "type": "string|array|object",
+        "default": "''"
+      },
+      {
+        "name": "appendTo",
+        "type": "HTMLElement|string",
+        "default": "'body'"
+      }
+    ],
+    "events": [
+      {
+        "name": "opened",
+        "type": "Boolean | Array"
+      }
+    ],
+    "slots": [
+      {
+        "name": "anchor",
+        "description": "Anchor element that activates the hovercard. Usually a button.",
+        "content": "Anchor element that activates the hovercard. Usually a button."
+      },
+      {
+        "name": "content",
+        "description": "Slot for the content that is displayed in the hovercard.",
+        "content": "Slot for the content that is displayed in the hovercard."
+      },
+      {
+        "name": "headerContent",
+        "description": "Slot for hovercard header content",
+        "content": "Slot for hovercard header content"
+      },
+      {
+        "name": "footerContent",
+        "description": "Slot for the footer content.",
+        "content": "Slot for the footer content."
+      }
+    ]
+  },
+  "DtImageViewer": {
+    "tag": "dt-image-viewer",
+    "import": "import { DtImageViewer } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "appendTo",
+        "type": "string",
+        "default": "body"
+      },
+      {
+        "name": "open",
+        "type": "boolean",
+        "default": null
+      },
+      {
+        "name": "imageSrc",
+        "type": "string",
+        "default": "./img/test.jpg"
+      },
+      {
+        "name": "imageAlt",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "imageButtonClass",
+        "type": "string",
+        "default": "d-wmn64 d-hmn64 w-wmx332 d-hmx332"
+      },
+      {
+        "name": "ariaLabel",
+        "type": "string",
+        "default": "none"
+      },
+      {
+        "name": "closeAriaLabel",
+        "type": "string",
+        "default": "none"
+      }
+    ],
+    "events": [
+      {
+        "name": "opened",
+        "type": "Boolean"
+      },
+      {
+        "name": "update:open",
+        "type": "undefined"
+      }
+    ],
+    "slots": []
+  },
+  "DtKeyboardShortcut": {
+    "tag": "dt-keyboard-shortcut",
+    "import": "import { DtKeyboardShortcut } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "inverted",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "shortcut",
+        "type": "string",
+        "default": "{cmd}+Ctrl+X"
+      },
+      {
+        "name": "screenReaderText",
+        "type": "string",
+        "default": null
+      }
+    ],
+    "events": [],
+    "slots": []
+  },
+  "DtLazyShow": {
+    "tag": "dt-lazy-show",
+    "import": "import { DtLazyShow } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "show",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "transition",
+        "type": "string",
+        "default": null
+      },
+      {
+        "name": "appear",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "events": [],
+    "slots": [
+      {
+        "name": "default",
+        "description": "Slot for main content",
+        "content": "Slot for main content"
+      }
+    ]
+  },
+  "DtSkeleton": {
+    "tag": "dt-skeleton",
+    "import": "import { DtSkeleton } from '@dialpad/dialtone-icons/vue3';",
+    "props": [
+      {
+        "name": "paragraphOption",
+        "type": "object|boolean",
+        "default": null
+      },
+      {
+        "name": "listItemOption",
+        "type": "object|boolean",
+        "default": null
+      },
+      {
+        "name": "textOption",
+        "type": "object",
+        "default": null
+      },
+      {
+        "name": "shapeOption",
+        "type": "object|boolean",
+        "default": null
+      },
+      {
+        "name": "animationDuration",
+        "type": "number",
+        "default": -1
+      },
+      {
+        "name": "ariaLabel",
+        "type": "string",
+        "default": "''"
+      },
+      {
+        "name": "animate",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "offset",
+        "type": "number",
+        "default": 1
+      }
+    ],
+    "events": [],
+    "slots": []
+  }
+}

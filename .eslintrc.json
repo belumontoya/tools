@@ -1,0 +1,52 @@
+{
+    "root": true,
+    "env": {
+      "node": true,
+      "browser": true
+    },
+    "extends": [
+      "plugin:vue/essential",
+      "@vue/standard"
+    ],
+    "parserOptions": {
+      "parser": "@babel/eslint-parser"
+    },
+    "rules": {
+      "indent": ["warn", 4],
+      "semi": ["warn", "always"],
+      "no-extra-semi": "warn",
+      "quotes": ["warn", "single"],
+      "vue/multi-word-component-names": "off",  // Example to turn off a Vue-specific rule,
+      "comma-dangle": "warn",
+      "space-before-function-paren": "warn",
+      "no-multiple-empty-lines": "warn",
+      "space-infix-ops": "warn",
+      "no-useless-escape": "warn",
+      "brace-style": "warn",
+      "no-unreachable": "warn",
+      "vue/no-deprecated-destroyed-lifecycle": "warn",
+      "vue/no-deprecated-v-on-native-modifier": "warn",
+      "object-curly-spacing": "warn",
+      "no-undef": "warn",
+      "eol-last": "warn",
+      "space-in-parens": "warn",
+      "no-multi-spaces": "warn",
+      "vue/no-reserved-props": "warn",
+      "vue/no-parsing-error": "warn",
+      "vue/return-in-computed-property": "warn",
+      "no-unused-vars": "warn",
+      "no-return-assign": "warn",
+      "vue/no-unused-vars": "warn"
+    },
+    "overrides": [
+      {
+        "files": [
+          "**/__tests__/*.{j,t}s?(x)",
+          "**/tests/unit/**/*.spec.{j,t}s?(x)"
+        ],
+        "env": {
+          "jest": true
+        }
+      }
+    ]
+  }

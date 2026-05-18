@@ -1,0 +1,34 @@
+{
+  "heroes": {
+    "houston-cli": {
+      "badge": "CLI Tool",
+      "title": "Houston CLI",
+      "description": "Launch Vue prototypes in seconds with automated scaffolding",
+      "buttons": [
+        {
+          "label": "Copy Install Command",
+          "action": "copy:npm install -g houston-cli"
+        },
+        {
+          "label": "GitHub",
+          "action": "https://github.com/belumontoya/belus-tools/tree/main/houston-cli"
+        }
+      ]
+    },
+    "claude-skills": {
+      "badge": "AI Workflows",
+      "title": "Claude Skills",
+      "description": "Automate your dev workflow with AI patterns",
+      "buttons": [
+        {
+          "label": "View All Skills",
+          "action": "https://github.com/belumontoya/belus-tools/tree/main/claude-skills"
+        },
+        {
+          "label": "Installation Guide",
+          "action": "https://github.com/belumontoya/belus-tools/tree/main/claude-skills#installation"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+.DS_Store
+.gitcredentials
+node_modules
+dist/
+src/.DS_Store
+.houston-log.json
+.DS_Store
+.env

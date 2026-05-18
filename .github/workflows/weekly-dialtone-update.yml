@@ -1,0 +1,45 @@
+# .github/workflows/weekly-dialtone-update.yml
+
+name: "🕐 Weekly Dialtone Update"
+
+on:
+  schedule:
+    - cron:  '0 2 * * 1'  # Every Monday at 02:00 UTC
+  workflow_dispatch:  # allows you to click “Run workflow” right now
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: "https://npm.pkg.github.com"
+          scope: "dialpad"
+        env:
+          NODE_AUTH_TOKEN: ${{ github.token }}
+
+      - name: Bump @dialpad/dialtone* deps
+        run: |
+          npx npm-check-updates -u '@dialpad/dialtone*'
+          npm install
+
+      - name: Create or update PR
+        uses: peter-evans/create-pull-request@v5
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: update/dialtone
+          commit-message: "mini(deps): update Dialtone to latest"
+          title: "mini(deps): update Dialtone packages to latest"
+          body: |
+            This PR bumps all `@dialpad/dialtone*` packages to their latest versions.
+            It will be rebased each day if a newer release appears.
+          labels: dependencies, auto-update
+          update-existing: true

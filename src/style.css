@@ -1,0 +1,435 @@
+@import "@dialpad/dialtone/css";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+}
+
+
+@keyframes moveBackground {
+    0% {
+        background-position: 0% 0%;
+    }
+    100% {
+        background-position: 0% -500%;
+    }
+}
+
+.container {
+  padding: 2rem;
+}
+
+/* Interactive Gradient Background - using Dialtone tokens */
+.gradient-bg {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  overflow: hidden;
+  background: linear-gradient(40deg, var(--dt-color-neutral-black), var(--dt-color-purple-900));
+  top: 0;
+  left: 0;
+  z-index: 0;
+  opacity: 0.15;
+}
+
+.gradient-bg .svgBlur {
+  display: none;
+}
+
+.gradient-bg .noiseBg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  mix-blend-mode: soft-light;
+  opacity: 0.3;
+}
+
+.gradient-bg .gradients-container {
+  filter: url(#goo) blur(40px);
+  width: 100%;
+  height: 100%;
+}
+
+.gradient-bg .g1 {
+  position: absolute;
+  background: radial-gradient(circle at center, color-mix(in srgb, var(--dt-color-magenta-200) 80%, transparent) 0, transparent 50%) no-repeat;
+  mix-blend-mode: hard-light;
+  width: 80%;
+  height: 80%;
+  top: calc(50% - 80% / 2);
+  left: calc(50% - 80% / 2);
+  transform-origin: center center;
+  animation: moveVertical 30s ease infinite;
+  opacity: 1;
+}
+
+.gradient-bg .g2 {
+  position: absolute;
+  background: radial-gradient(circle at center, color-mix(in srgb, var(--dt-color-purple-200) 80%, transparent) 0, transparent 50%) no-repeat;
+  mix-blend-mode: hard-light;
+  width: 80%;
+  height: 80%;
+  top: calc(50% - 80% / 2);
+  left: calc(50% - 80% / 2);
+  transform-origin: calc(50% - 400px);
+  animation: moveInCircle 20s reverse infinite;
+  opacity: 1;
+}
+
+.gradient-bg .g3 {
+  position: absolute;
+  background: radial-gradient(circle at center, color-mix(in srgb, var(--dt-color-purple-250) 80%, transparent) 0, transparent 50%) no-repeat;
+  mix-blend-mode: hard-light;
+  width: 80%;
+  height: 80%;
+  top: calc(50% - 80% / 2 + 200px);
+  left: calc(50% - 80% / 2 - 500px);
+  transform-origin: calc(50% + 400px);
+  animation: moveInCircle 40s linear infinite;
+  opacity: 1;
+}
+
+.gradient-bg .g4 {
+  position: absolute;
+  background: radial-gradient(circle at center, color-mix(in srgb, var(--dt-color-magenta-300) 80%, transparent) 0, transparent 50%) no-repeat;
+  mix-blend-mode: hard-light;
+  width: 80%;
+  height: 80%;
+  top: calc(50% - 80% / 2);
+  left: calc(50% - 80% / 2);
+  transform-origin: calc(50% - 200px);
+  animation: moveHorizontal 40s ease infinite;
+  opacity: 0.7;
+}
+
+.gradient-bg .g5 {
+  position: absolute;
+  background: radial-gradient(circle at center, color-mix(in srgb, var(--dt-color-purple-300) 80%, transparent) 0, transparent 50%) no-repeat;
+  mix-blend-mode: hard-light;
+  width: calc(80% * 2);
+  height: calc(80% * 2);
+  top: calc(50% - 80%);
+  left: calc(50% - 80%);
+  transform-origin: calc(50% - 800px) calc(50% + 200px);
+  animation: moveInCircle 20s ease infinite;
+  opacity: 1;
+}
+
+.gradient-bg .interactive {
+  position: absolute;
+  background: radial-gradient(circle at center, color-mix(in srgb, var(--dt-color-purple-250) 80%, transparent) 0, transparent 50%) no-repeat;
+  mix-blend-mode: hard-light;
+  width: 100%;
+  height: 100%;
+  top: -50%;
+  left: -50%;
+  opacity: 0.7;
+}
+
+@keyframes moveInCircle {
+  0% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(180deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes moveVertical {
+  0% {
+    transform: translateY(-50%);
+  }
+  50% {
+    transform: translateY(50%);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes moveHorizontal {
+  0% {
+    transform: translateX(-50%) translateY(-10%);
+  }
+  50% {
+    transform: translateX(50%) translateY(10%);
+  }
+  100% {
+    transform: translateX(-50%) translateY(-10%);
+  }
+}
+
+/* LIQUID GLASS STYLES - Simplified */
+
+.liquidGlass-wrapper {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1.5px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 2.2);
+}
+
+.liquidGlass-wrapper:hover {
+  transform: scale(1.02);
+  box-shadow: 0 30px 50px rgba(0, 0, 0, 0.3);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Remove these - not needed anymore */
+.liquidGlass-effect,
+.liquidGlass-tint,
+.liquidGlass-shine {
+  display: none;
+}
+
+.liquidGlass-text {
+  position: relative;
+  z-index: 1;
+  padding: 1.5rem;
+  height: 100%;
+}
+
+.dock {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+/* MARKDOWN CONTENT STYLES */
+
+.markdown-content {
+  color: var(--dt-color-foreground-primary);
+  font-size: var(--dt-typography-body-md-font-size);
+  line-height: var(--dt-typography-body-md-line-height);
+  width: 100%;
+}
+
+/* Headings - proper hierarchy */
+.markdown-content h1 {
+  display: none; /* Hero is the H1 */
+}
+
+.markdown-content h2 {
+  font-size: var(--dt-typography-headline-xl-font-size);
+  font-weight: var(--dt-typography-headline-xl-font-weight);
+  line-height: var(--dt-typography-headline-xl-line-height);
+  color: var(--dt-color-neutral-white);
+  margin-top: var(--dt-space-700);
+  margin-bottom: var(--dt-space-500);
+  padding-bottom: var(--dt-space-400);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.markdown-content h3 {
+  font-size: var(--dt-typography-headline-lg-font-size);
+  font-weight: var(--dt-typography-headline-lg-font-weight);
+  line-height: var(--dt-typography-headline-lg-line-height);
+  color: var(--dt-color-neutral-white);
+  margin-top: var(--dt-space-600);
+  margin-bottom: var(--dt-space-400);
+}
+
+.markdown-content h4 {
+  font-size: var(--dt-typography-headline-lg-compact-font-size);
+  font-weight: var(--dt-typography-headline-lg-compact-font-weight);
+  line-height: var(--dt-typography-headline-lg-compact-line-height);
+  color: var(--dt-color-foreground-primary);
+  margin-top: var(--dt-space-500);
+  margin-bottom: var(--dt-space-400);
+}
+
+/* First heading has no top margin */
+.markdown-content > h1:first-child,
+.markdown-content > h2:first-child,
+.markdown-content > h3:first-child,
+.markdown-content > h4:first-child {
+  margin-top: 0;
+}
+
+/* Text */
+.markdown-content p {
+  margin-bottom: var(--dt-space-500);
+  color: var(--dt-color-foreground-secondary);
+  font-size: var(--dt-typography-body-md-font-size);
+  line-height: var(--dt-typography-body-md-line-height);
+}
+
+.markdown-content strong {
+  font-weight: var(--dt-font-weight-bold);
+  color: var(--dt-color-neutral-white);
+}
+
+.markdown-content em {
+  font-style: italic;
+  color: var(--dt-color-foreground-primary);
+}
+
+/* Lists */
+.markdown-content ul,
+.markdown-content ol {
+  margin-bottom: var(--dt-space-500);
+  padding-left: var(--dt-space-600);
+  color: var(--dt-color-foreground-secondary);
+}
+
+.markdown-content li {
+  margin-bottom: var(--dt-space-300);
+  line-height: 1.6;
+}
+
+.markdown-content li::marker {
+  color: var(--dt-color-purple-500);
+}
+
+.markdown-content ul ul,
+.markdown-content ol ul,
+.markdown-content ul ol,
+.markdown-content ol ol {
+  margin-top: var(--dt-space-300);
+  margin-bottom: var(--dt-space-300);
+}
+
+/* Links */
+.markdown-content a {
+  color: var(--dt-color-purple-500);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.markdown-content a:hover {
+  color: var(--dt-color-purple-600);
+  border-bottom-color: var(--dt-color-purple-500);
+}
+
+/* Inline Code */
+.markdown-content code {
+  font-family: var(--dt-font-family-mono);
+  font-size: 0.9em;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--dt-color-purple-500);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  font-weight: var(--dt-font-weight-medium);
+}
+
+/* Code Blocks - Dark background for readability */
+.markdown-content pre {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: var(--dt-space-500);
+  margin: var(--dt-space-500) 0;
+  overflow-x: auto;
+}
+
+.markdown-content pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--dt-color-neutral-white);
+  font-size: var(--dt-typography-code-md-font-size);
+  line-height: 1.5;
+  font-weight: var(--dt-font-weight-normal);
+}
+
+/* Custom scrollbar for code blocks */
+.markdown-content pre::-webkit-scrollbar {
+  height: 8px;
+}
+
+.markdown-content pre::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+}
+
+.markdown-content pre::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+.markdown-content pre::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Tables */
+.markdown-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: var(--dt-space-600) 0;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.markdown-content th {
+  background: rgba(255, 255, 255, 0.1);
+  padding: var(--dt-space-400);
+  text-align: left;
+  font-weight: var(--dt-font-weight-semi-bold);
+  color: var(--dt-color-neutral-white);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: var(--dt-typography-label-md-font-size);
+}
+
+.markdown-content td {
+  padding: var(--dt-space-400);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--dt-color-foreground-secondary);
+  font-size: var(--dt-typography-body-md-font-size);
+}
+
+.markdown-content tr:last-child td {
+  border-bottom: none;
+}
+
+.markdown-content tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+/* Horizontal Rules - Hidden */
+.markdown-content hr {
+  display: none;
+}
+
+/* Blockquotes */
+.markdown-content blockquote {
+  border-left: 3px solid var(--dt-color-purple-500);
+  padding-left: var(--dt-space-500);
+  margin: var(--dt-space-500) 0;
+  color: var(--dt-color-foreground-secondary);
+  font-style: italic;
+}
+
+.markdown-content blockquote p {
+  margin-bottom: var(--dt-space-400);
+}
+
+/* Images (if any) */
+.markdown-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: var(--dt-space-500) 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
